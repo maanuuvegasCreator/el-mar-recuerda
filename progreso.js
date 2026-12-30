@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 11:38",
- "total": 6.1,
+ "actualizado": "2026-12-30 12:08",
+ "total": 5.1,
  "siguiente": 1,
  "fases": [
   {
@@ -45,8 +45,8 @@ window.PROGRESO = {
    ]
   },
   {
-   "nombre": "¿Es divertido?",
-   "que": "Una cala en bloques grises con marea, un enemigo y un nombre",
+   "nombre": "¿Da miedo?",
+   "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
    "hecho": 10.0,
@@ -60,15 +60,15 @@ window.PROGRESO = {
      "estado": "marcha"
     },
     {
-     "texto": "Iria corre, trepa, pelea y usa el farol",
+     "texto": "Iria corre, trepa y usa el farol",
      "estado": "marcha"
     },
     {
-     "texto": "Un Olvidado que persigue y se defiende",
+     "texto": "Figuras que solo se mueven a oscuras",
      "estado": "marcha"
     },
     {
-     "texto": "Descubrir su nombre y liberarlo",
+     "texto": "Acercarse, alumbrar y decir su nombre",
      "estado": "marcha"
     },
     {
@@ -125,7 +125,7 @@ window.PROGRESO = {
   {
    "nombre": "Prueba completa",
    "que": "Los primeros 90 minutos, terminados",
-   "puerta": "Lo prueban entre 5 y 10 personas y decides si el juego dura 60, 30 o 12 horas",
+   "puerta": "Lo prueban entre 5 y 10 personas y confirmas si seguimos con las 20 horas",
    "peso": 13,
    "hecho": 7.7,
    "puntos": [
@@ -158,9 +158,9 @@ window.PROGRESO = {
   {
    "nombre": "Esqueleto",
    "que": "El juego entero de principio a fin, en gris y con textos",
-   "puerta": "La historia funciona sin gráficos",
+   "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 15.2,
+   "hecho": 8.3,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -171,12 +171,12 @@ window.PROGRESO = {
      "estado": "hecho"
     },
     {
-     "texto": "62 misiones diseñadas",
-     "estado": "hecho"
+     "texto": "Misiones adaptadas a terror",
+     "estado": "falta"
     },
     {
      "texto": "Diálogos de todas las misiones",
-     "estado": "marcha"
+     "estado": "falta"
     },
     {
      "texto": "Misiones jugables en gris",
@@ -284,34 +284,36 @@ window.PROGRESO = {
    "hechas": 131
   },
   {
-   "nombre": "Misiones diseñadas paso a paso",
-   "total": 62,
-   "nota": "28 horas de las 60. El resto son nombres, faros, pecios y el pueblo",
-   "hechas": 62
+   "nombre": "Misiones diseñadas para el juego de terror",
+   "total": 33,
+   "nota": "Había 62 para un juego de 60 horas. Se están adaptando a 20",
+   "en_revision": true,
+   "hechas": 0
   },
   {
    "nombre": "Misiones con diálogos escritos",
-   "total": 62,
-   "nota": "Escritas las seis primeras, el arranque de 90 minutos",
-   "hechas": 6
+   "total": 33,
+   "nota": "Las seis primeras están escritas y se repasan con el tono nuevo",
+   "en_revision": true,
+   "hechas": 0
   },
   {
    "nombre": "Misiones que se pueden jugar",
-   "total": 62,
+   "total": 33,
    "hechas": 0,
-   "nota": "Empiezan cuando la cala sea divertida"
+   "nota": "Empiezan cuando la cala dé miedo de verdad"
   },
   {
    "nombre": "Zonas del mapa terminadas",
    "total": 6,
    "hechas": 0,
-   "nota": "Brétema y las cinco franjas del fondo"
+   "nota": "El pueblo y cinco zonas del fondo, más pequeñas y más densas"
   },
   {
    "nombre": "Enemigos y jefes terminados",
-   "total": 13,
+   "total": 9,
    "hechas": 0,
-   "nota": "Ocho tipos y cinco jefes"
+   "nota": "Cuatro tipos de figura y cinco jefes"
   },
   {
    "nombre": "Personajes con rostro terminados",
@@ -320,10 +322,10 @@ window.PROGRESO = {
    "nota": "Iria y otros cinco"
   },
   {
-   "nombre": "Faros y pecios explorables",
-   "total": 33,
+   "nombre": "Faros y barcos hundidos",
+   "total": 11,
    "hechas": 0,
-   "nota": "Nueve faros y 24 barcos hundidos"
+   "nota": "Cinco faros, que son los refugios, y seis barcos opcionales"
   },
   {
    "nombre": "Sonidos de la cala",
@@ -340,8 +342,12 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "La cala que vas a poder jugar",
-   "detalle": "El código de Iria, del Olvidado y del cuaderno está escrito. Ahora se prepara dentro de Unreal."
+   "que": "La cala, ahora en versión terror",
+   "detalle": "Primero se cierra la que ya estaba casi lista. Después, a oscuras: las figuras solo avanzan cuando no las alumbras."
+  },
+  {
+   "que": "La historia pasa de 60 a 20 horas",
+   "detalle": "De 62 misiones a unas 33. Se quedan los giros importantes y los 131 pasajeros; se van los recados."
   },
   {
    "que": "Materiales reales para la cala",
@@ -435,6 +441,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:08",
+   "titulo": "Será un juego de terror de 20 horas",
+   "texto": "Las figuras de sal solo se mueven cuando no las alumbras, y la única forma de librarte de una es acercarte y decir su nombre. Las misiones se están adaptando, así que el porcentaje baja: solo cuenta lo que vale para el juego nuevo.",
+   "total": 5.1
+  },
   {
    "cuando": "2026-12-30 11:38",
    "titulo": "Ya se puede oír la cala",
