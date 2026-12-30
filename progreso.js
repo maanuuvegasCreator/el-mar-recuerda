@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 14:01",
- "total": 9.7,
+ "actualizado": "2026-12-30 14:13",
+ "total": 10.0,
  "siguiente": 1,
  "fases": [
   {
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 46.2,
+   "hecho": 53.8,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -73,7 +73,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Teclado y ratón, o mando de Xbox o PlayStation",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Se abre con JUGAR.bat y se ve bien",
@@ -348,20 +348,20 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "Que la cala dé miedo",
-   "detalle": "Ya se ha visto en pantalla. Se está oscureciendo la noche, metiendo niebla, haciendo visible el haz del farol y apartando la cámara para que Iria no tape a las figuras."
+   "que": "Meter las piezas realistas en el juego",
+   "detalle": "Roca y arena escaneadas, la figura de sal, las algas y el farol, dentro de Unreal."
   },
   {
    "que": "Llenar la cala",
    "detalle": "Se veía vacía. Se preparan restos del barco, maletas, redes, algas y rocas de verdad, y se colocan para que cuenten de quién era cada cosa."
   },
   {
-   "que": "Mando y teclado",
-   "detalle": "Que la cala se juegue entera con los dos, y que en pantalla salgan los botones del que uses."
-  },
-  {
    "que": "Repaso de la historia",
    "detalle": "Los diálogos están completos. Ahora se ajustan las fichas antiguas a lo que cuenta el juego."
+  },
+  {
+   "que": "Los primeros 90 minutos",
+   "detalle": "Planos de las seis primeras misiones: medidas, figuras, refugios y ritmo del miedo."
   }
  ],
  "tuyo": [],
@@ -413,26 +413,26 @@ window.PROGRESO = {
   {
    "archivo": "cala_farol.jpg",
    "titulo": "Farol en alto",
-   "texto": "Una figura en el borde de la luz. Mientras la alumbres, no se mueve.",
-   "alt": "Iria de espaldas alza el farol de noche en el fondo de la cala; delante, una figura blanca quieta junto a una poza"
+   "texto": "La luz abre un círculo en la niebla. Mientras la alumbres, no se mueve.",
+   "alt": "Iria de espaldas alza el farol; en el círculo de luz, entre la niebla, una figura blanca quieta junto a una poza negra"
   },
   {
-   "archivo": "cala_refugio.jpg",
-   "titulo": "A Laxe Alta",
-   "texto": "Un refugio: aquí no llega el mar.",
-   "alt": "Iria con el farol en lo alto de una roca, bajo un poste con luz; al fondo, el mar vacío y otro refugio"
+   "archivo": "cala_dos.jpg",
+   "titulo": "Una a cada lado",
+   "texto": "No puedes alumbrar a las dos.",
+   "alt": "Iria con el farol bajo entre dos figuras de sal en la niebla, una a cada lado; al fondo, dos ventanas encendidas"
   },
   {
-   "archivo": "cala_pasillo.jpg",
-   "titulo": "El pasillo",
-   "texto": "Un paso estrecho entre las peñas.",
-   "alt": "Iria entre dos paredes de roca iluminadas por el farol; al fondo, un hueco con cielo azul oscuro"
+   "archivo": "cala_mando.jpg",
+   "titulo": "Teclado, ratón o mando",
+   "texto": "Los botones en pantalla cambian según lo que uses. Esta pantalla sirve para comprobar el mando.",
+   "alt": "Pantalla de prueba de un mando DualShock 4 con sus botones dibujados"
   },
   {
    "archivo": "cala_nombres.jpg",
    "titulo": "¿Quién fue?",
    "texto": "Hay que decir el nombre sin que se apague la luz.",
-   "alt": "Panel con seis nombres para elegir mientras Iria está ante una figura de sal"
+   "alt": "Iria a la izquierda ante una figura de sal y, a la derecha, un panel con seis nombres para elegir"
   }
  ],
  "metas": [
@@ -491,6 +491,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 14:13",
+   "titulo": "Noche, niebla y mando",
+   "texto": "La cala ya se juega entera con teclado y ratón o con mando. La noche es más oscura, hay niebla y la cámara va al hombro. Ahora toca llenarla: se veía vacía.",
+   "total": 10.0
+  },
   {
    "cuando": "2026-12-30 13:58",
    "titulo": "Las primeras piezas realistas",
