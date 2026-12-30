@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 16:43",
- "total": 11.9,
+ "actualizado": "2026-12-30 17:25",
+ "total": 11.6,
  "siguiente": 1,
  "fases": [
   {
@@ -8,7 +8,7 @@ window.PROGRESO = {
    "que": "Todo listo para que los agentes trabajen dentro de Unreal",
    "puerta": "Abres tú un ejecutable hecho por agentes",
    "peso": 2,
-   "hecho": 87.5,
+   "hecho": 100.0,
    "puntos": [
     {
      "texto": "Unreal 5.9 y herramientas instaladas",
@@ -40,7 +40,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Ejecutable que abres tú",
-     "estado": "falta"
+     "estado": "hecho"
     }
    ]
   },
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 53.8,
+   "hecho": 41.2,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -85,6 +85,14 @@ window.PROGRESO = {
     },
     {
      "texto": "La cala vestida: rocas, algas y restos del barco",
+     "estado": "marcha"
+    },
+    {
+     "texto": "Física: el agua empuja, las cosas pesan, ruedan y flotan",
+     "estado": "marcha"
+    },
+    {
+     "texto": "Una misión entera, del menú al final",
      "estado": "marcha"
     },
     {
@@ -126,7 +134,7 @@ window.PROGRESO = {
     },
     {
      "texto": "60 fps en tu portátil",
-     "estado": "falta"
+     "estado": "marcha"
     }
    ]
   },
@@ -364,8 +372,16 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "La primera copia para jugar",
-   "detalle": "La cala entera, de noche, para abrirla con doble clic. Sirve para saber si da miedo y si se maneja bien; los gráficos no son los finales."
+   "que": "La segunda copia: una misión entera",
+   "detalle": "Con menú, diálogos, elección, pistas, una huida y un final que se guarda. Es «No son rocas»: la primera vez que Iria ve moverse a una figura."
+  },
+  {
+   "que": "Física",
+   "detalle": "Que el agua empuje, que las cajas y las boyas pesen, floten y suenen, y que un golpe a oscuras atraiga a quien no debe."
+  },
+  {
+   "que": "Que vaya fluido",
+   "detalle": "La primera copia iba a tirones. Desde ahora, ninguna sale sin medir antes que da 60 fotogramas por segundo."
   },
   {
    "que": "Agua, luz y reflejos",
@@ -521,6 +537,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 17:25",
+   "titulo": "Primera copia, jugada",
+   "texto": "Se abre con doble clic y se ha jugado por primera vez. Faltan física, una misión completa y que vaya fluida: es justo lo que trae la segunda.",
+   "total": 11.6
+  },
   {
    "cuando": "2026-12-30 16:43",
    "titulo": "La cala se ha llenado",
