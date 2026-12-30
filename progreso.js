@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 13:23",
- "total": 9.6,
+ "actualizado": "2026-12-30 13:44",
+ "total": 10.0,
  "siguiente": 1,
  "fases": [
   {
@@ -164,7 +164,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 25.1,
+   "hecho": 27.8,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -180,7 +180,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Diálogos de todas las misiones",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Misiones jugables en gris",
@@ -296,8 +296,8 @@ window.PROGRESO = {
   {
    "nombre": "Misiones con diálogos escritos",
    "total": 36,
-   "nota": "El prólogo y los cuatro primeros actos enteros, y cinco misiones de compañeros. Falta el final",
-   "hechas": 29
+   "nota": "Todos: del prólogo al final, y las ocho de compañeros. Falta leerlos en voz alta y revisar las líneas en gallego",
+   "hechas": 36
   },
   {
    "nombre": "Misiones que se pueden jugar",
@@ -352,8 +352,8 @@ window.PROGRESO = {
    "detalle": "Que la cala se juegue entera con los dos, y que en pantalla salgan los botones del que uses."
   },
   {
-   "que": "Más diálogos",
-   "detalle": "El final del juego: las últimas cuatro misiones y tres de compañeros."
+   "que": "Repaso de la historia",
+   "detalle": "Los diálogos están completos. Ahora se ajustan las fichas antiguas a lo que cuenta el juego."
   },
   {
    "que": "Materiales reales para la cala",
@@ -479,6 +479,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 13:44",
+   "titulo": "Todos los diálogos, escritos",
+   "texto": "Las 36 misiones del juego tienen sus diálogos, del prólogo a los finales: 3.785 líneas y 51 decisiones para quien juega. Falta leerlos en voz alta.",
+   "total": 10.0
+  },
   {
    "cuando": "2026-12-30 13:23",
    "titulo": "Diálogos del cuarto acto",
