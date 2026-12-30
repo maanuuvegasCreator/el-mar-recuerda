@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>El mar recuerda: avance</title>
+<meta name="claude:search" content="Página de seguimiento del desarrollo de un videojuego de aventura. Muestra el porcentaje hecho y lo que queda del juego entero, las ocho fases con su puerta, piezas contadas una a una, en qué se trabaja ahora, imágenes del juego y la lista de avances con fecha y hora. También se puede buscar como panel de progreso, hoja de ruta o diario de desarrollo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Almendra:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--mist:#cbd7d3;--ink:#0c2529;--deep:#0b2327;--mid:#15434a;--pale:#e4ebe8;--red:#d9502b;--lamp:#ffb48a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--pale);font:17px/1.5 "Alegreya Sans",Calibri,sans-serif;overflow-x:clip;color-scheme:dark}
+h1,h2,h3{font-family:Almendra,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:23px}
+p{margin:0;max-width:66ch}
+ul,ol{list-style:none;margin:0;padding:0}
+.n{font-weight:700;line-height:1.05;font-variant-numeric:lining-nums tabular-nums}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.light{background:var(--mist);color:var(--ink)}.mid{background:var(--mid)}
+.bar{display:block;height:12px;background:#ffffff26;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--lamp);min-width:2px}
+.light .bar{background:#0c25292b}.light .bar i{background:var(--red)}
+.bar i[data-z]{min-width:0}
+.top{position:relative;min-height:min(78vh,720px);display:flex;padding:clamp(22px,3.4vw,44px) max(5vw,16px);background:#0a1518}
+.top>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.top::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071316e6,#07131680 30%,#07131600 54%),linear-gradient(0deg,#071316b3,#07131600 30%)}
+.top .in{position:relative;z-index:1;width:100%;margin-block:0;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.big{font-size:clamp(84px,13vw,152px);line-height:.9;letter-spacing:-.02em;color:var(--lamp);margin-top:18px}
+.big small{font-size:.5em}
+.top p{font-size:19px;max-width:30ch;margin-top:12px}.top p b{display:block;font-size:28px;line-height:1.2;margin-bottom:6px}
+.gate{max-width:min(420px,100%)}
+.gate div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
+.gate .n{font-size:34px;color:var(--lamp)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 64px;align-items:start}
+.two h2{margin-bottom:20px}
+.chk li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:12px;padding:10px 0;border-top:1px solid #ffffff2e;align-items:baseline}
+.chk svg{width:20px;height:20px;align-self:center}
+.chk span{font-size:15px;opacity:.85}
+.now li{padding:12px 0;border-top:1px solid #ffffff2e}
+.now b{font-size:19px}
+.you{grid-column:1/-1;padding:20px 22px;background:var(--deep);border-radius:3px}
+.you ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 36px;margin-top:12px}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px;margin-top:26px}
+.gal figure{margin:0;grid-column:span 3}.gal figure:nth-child(3n+1){grid-column:1/-1}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#071a1e;border-radius:3px}
+.gal figcaption{margin-top:10px}.gal b{font:700 22px/1.2 Almendra,Georgia,serif;display:block}
+.pz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 56px;margin-top:28px}
+.pz div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:6px}
+.pz b{font-size:19px;line-height:1.25}.pz .n{font-size:28px;white-space:nowrap;flex:none}
+.pz p{font-size:16px;margin-top:6px}
+.ph{margin-top:26px}
+.ph>li{display:grid;grid-template-columns:120px minmax(0,300px) minmax(0,1fr);gap:8px 36px;padding:24px 0;border-top:1px solid #3a6167}
+.ph .n{font-size:40px}.ph .z{opacity:.65}
+.ph .bar{grid-column:2/-1;height:8px}
+.ph em{font-style:normal;color:var(--lamp)}
+.ph dl{margin:0;display:grid;gap:8px}.ph dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px}
+.ph dt{font-weight:700}.ph dd{margin:0}
+.log{margin-top:26px}
+.log li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:4px 28px;padding:16px 0;border-top:1px solid #0c25294d}
+.log time{font-weight:700}.log b{font-size:20px;line-height:1.25;display:block}.log .n{font-size:24px;color:#a5330f}
+.fine{font-size:16px;margin-top:26px}
+.band a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media(max-width:820px){.two,.pz{grid-template-columns:minmax(0,1fr)}.ph>li{grid-template-columns:minmax(0,1fr)}.ph .bar{grid-column:1;order:-1}}
+@media(max-width:600px){.gal figure{grid-column:1/-1}.log li{grid-template-columns:minmax(0,1fr)}.top>img{object-position:34% 60%}.top::after{background:linear-gradient(180deg,#071316e6,#071316a6 36%,#07131600 56%),linear-gradient(0deg,#071316b3,#07131600 30%)}}
+</style>
+</head>
+<body>
+<header class="top"><img src="img/ultramar.jpg" alt=""><div class="in">
+<div><h1>El mar recuerda: cómo va</h1><div class="n big" id="tot"></div><p id="left">Leyendo los datos del proyecto…</p></div>
+<div class="gate" id="gate"></div>
+</div></header>
+<main id="m" hidden>
+<section class="band mid"><div class="in two">
+<div><h2>Para poder jugar la primera cala</h2><ul class="chk" id="chk"></ul></div>
+<div><h2>En esto se trabaja ahora</h2><ul class="now" id="now"></ul></div>
+<div class="you"><h3>Lo que te toca a ti</h3><ul id="you"></ul></div>
+</div></section>
+<section class="band"><div class="in"><h2>Lo que se va viendo</h2><p class="fine" style="margin-top:12px">Son bocetos en 3D para fijar el aspecto, con acabado de pintura. El juego irá a materiales realistas. Cuando haya capturas del juego de verdad, saldrán aquí.</p><div class="gal" id="gal"></div></div></section>
+<section class="band light"><div class="in"><h2>Pieza a pieza</h2><div class="pz" id="pz"></div></div></section>
+<section class="band"><div class="in"><h2>Las ocho fases</h2><ol class="ph" id="ph"></ol></div></section>
+<section class="band light"><div class="in"><h2>Cada avance</h2><ol class="log" id="log"></ol>
+<p class="fine">Las piezas se cuentan en los archivos del proyecto. Un punto solo suma cuando está hecho y comprobado; lo que está a medias cuenta cero. Cuánto pesa cada fase es una estimación mía y se corregirá al acabar la fase 3, cuando sepamos lo que cuesta de verdad una hora de juego.</p></div></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const num=x=>Number(x).toLocaleString('es-ES',{maximumFractionDigits:1});
+const pc=x=>num(x)+'\u00a0%';
+const bar=p=>`<span class="bar"><i ${p?'':'data-z'} style="width:${Number(p)}%"></i></span>`;
+const icon={hecho:'<path d="M3 11l5 5L17 5" fill="none" stroke="#ffb48a" stroke-width="3"/>',marcha:'<circle cx="10" cy="10" r="7" fill="none" stroke="#ffb48a" stroke-width="2.5"/><path d="M10 3a7 7 0 0 1 0 14z" fill="#ffb48a"/>',falta:'<circle cx="10" cy="10" r="7" fill="none" stroke="#e4ebe8" stroke-width="1.5" opacity=".7"/>'};
+const say={hecho:'hecho',marcha:'en marcha',falta:'falta'};
+const mes=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const when=s=>{const[,,m,d,t]=s.match(/^(\d+)-(\d+)-(\d+) (.+)$/);return `${+d} ${mes[m-1]}, ${t}`};
+const draw=d=>{
+  const g=d.fases[d.siguiente];
+  $('tot').innerHTML=`${num(d.total)}<small>\u00a0%</small>`;
+  $('left').innerHTML=`<b>hecho. Queda el ${pc(100-d.total)}</b>Contando el juego entero, hasta que se pueda comprar. Actualizado: ${when(d.actualizado)}.`;
+  $('gate').innerHTML=`<div><b>Próxima puerta: ${e(g.nombre)}</b><span class="n">${pc(g.hecho)}</span></div>${bar(g.hecho)}`;
+  $('chk').innerHTML=g.puntos.map(p=>`<li><svg viewBox="0 0 20 20" aria-hidden="true">${icon[p.estado]}</svg>${e(p.texto)}<span>${say[p.estado]}</span></li>`).join('');
+  $('now').innerHTML=d.marcha.map(x=>`<li><b>${e(x.que)}</b><p>${e(x.detalle)}</p></li>`).join('')||'<li>Nada en marcha ahora mismo.</li>';
+  $('you').innerHTML=d.tuyo.map(x=>`<li>${e(x)}</li>`).join('');
+  $('you').parentNode.hidden=!d.tuyo.length;
+  $('gal').innerHTML=d.imagenes.map(i=>`<figure><img src="img/${e(i.archivo)}?v=${encodeURIComponent(d.actualizado)}" loading="lazy" alt="${e(i.alt)}"><figcaption><b>${e(i.titulo)}</b>${e(i.texto)}</figcaption></figure>`).join('');
+  $('pz').innerHTML=d.piezas.map(p=>`<div style="display:block"><div><b>${e(p.nombre)}</b><span class="n">${num(p.hechas)} / ${num(p.total)}</span></div>${bar(Math.min(100,100*p.hechas/p.total))}<p>${e(p.nota)}</p></div>`).join('');
+  $('ph').innerHTML=d.fases.map((f,i)=>{
+    const l=(k,t)=>{const x=f.puntos.filter(p=>p.estado===k).map(p=>e(p.texto));return x.length?`<div><dt>${t}</dt><dd>${x.join(' · ')}</dd></div>`:''};
+    return `<li><span class="n ${f.hecho?'':'z'}">${pc(f.hecho)}</span><div><h3>${i}. ${e(f.nombre)}</h3><p>${e(f.que)}. Pesa un ${pc(f.peso)} del total.</p></div><dl>${l('hecho','Hecho')}${l('marcha','En marcha')}${l('falta','Falta')}<div><dt>Puerta</dt><dd><em>${e(f.puerta)}</em></dd></div></dl>${bar(f.hecho)}</li>`}).join('');
+  $('log').innerHTML=d.avances.map(a=>`<li><time datetime="${e(a.cuando.replace(' ','T'))}">${when(a.cuando)}</time><div><b>${e(a.titulo)}</b><p>${e(a.texto)}</p></div>${a.total?`<span class="n">${pc(a.total)}</span>`:''}</li>`).join('');
+  $('m').hidden=false;
+};
+// Los datos llegan como script y no con fetch para que la página funcione al abrirla con doble clic.
+// Se vuelven a leer cada 20 segundos: si hay un avance nuevo, se repinta sola.
+let last='';
+const load=()=>{
+  const s=document.createElement('script');
+  s.src='progreso.js?t='+Date.now();
+  s.onload=()=>{s.remove();const d=window.PROGRESO;if(d&&JSON.stringify(d)!==last){last=JSON.stringify(d);draw(d)}};
+  s.onerror=()=>{s.remove();if(!last)$('left').textContent='No encuentro los datos. Esta página tiene que estar en la carpeta del proyecto.'};
+  document.head.append(s);
+};
+load();setInterval(load,20000);
+}
+</script>
+</body>
+</html>
