@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:27",
- "total": 7.5,
+ "actualizado": "2026-12-30 12:37",
+ "total": 7.6,
  "siguiente": 1,
  "fases": [
   {
@@ -160,7 +160,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 16.2,
+   "hecho": 17.4,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -292,8 +292,8 @@ window.PROGRESO = {
   {
    "nombre": "Misiones con diálogos escritos",
    "total": 36,
-   "nota": "Las seis primeras, ya con el tono de terror",
-   "hechas": 6
+   "nota": "El prólogo y el primer acto enteros, y dos misiones de compañeros",
+   "hechas": 9
   },
   {
    "nombre": "Misiones que se pueden jugar",
@@ -345,7 +345,7 @@ window.PROGRESO = {
   },
   {
    "que": "Más diálogos",
-   "detalle": "El resto del primer acto y las primeras misiones de compañeros."
+   "detalle": "El segundo acto: el bosque de algas."
   },
   {
    "que": "Materiales reales para la cala",
@@ -445,6 +445,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:37",
+   "titulo": "El primer acto ya tiene todos sus diálogos",
+   "texto": "Once misiones escritas y 1.146 líneas. Es la primera vez que perdemos a alguien del pueblo delante del jugador.",
+   "total": 7.6
+  },
   {
    "cuando": "2026-12-30 12:27",
    "titulo": "La historia ya cabe en 20 horas",
