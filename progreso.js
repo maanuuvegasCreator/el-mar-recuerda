@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 13:44",
+ "actualizado": "2026-12-30 13:58",
  "total": 10.0,
  "siguiente": 1,
  "fases": [
@@ -357,7 +357,7 @@ window.PROGRESO = {
   },
   {
    "que": "Materiales reales para la cala",
-   "detalle": "Roca, arena y farol escaneados de verdad y libres de derechos. En Blender se preparan las algas, la sal de los Olvidados y la luz del agua."
+   "detalle": "Hechas en Blender: figura de sal, algas, farol, rocas y arena. Ahora toca meterlas en Unreal."
   }
  ],
  "tuyo": [],
@@ -431,6 +431,14 @@ window.PROGRESO = {
    "alt": "Panel con seis nombres para elegir mientras Iria está ante una figura de sal"
   }
  ],
+ "metas": [
+  {
+   "archivo": "rincon.jpg",
+   "titulo": "Un rincón del fondo",
+   "texto": "Rocas y arena escaneadas de verdad. La figura de sal, las algas y la llama del farol están hechas por código.",
+   "alt": "De noche, una mujer de sal con pañuelo, toquilla y maleta, sin cara, de pie ante una poza; delante, un farol encendido y, detrás, algas altas como árboles"
+  }
+ ],
  "sonidos": [
   {
    "archivo": "retirada.mp3",
@@ -479,6 +487,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 13:58",
+   "titulo": "Las primeras piezas realistas",
+   "texto": "Una figura de sal con su ropa y su maleta, algas altas como árboles, el farol y las rocas. Están hechas en Blender; ahora toca meterlas en el juego.",
+   "total": 10.0
+  },
   {
    "cuando": "2026-12-30 13:44",
    "titulo": "Todos los diálogos, escritos",
