@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:10",
- "total": 5.1,
+ "actualizado": "2026-12-30 12:12",
+ "total": 6.3,
  "siguiente": 1,
  "fases": [
   {
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 10.0,
+   "hecho": 40.0,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -57,11 +57,11 @@ window.PROGRESO = {
     },
     {
      "texto": "La cala montada en gris",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Iria corre, trepa y usa el farol",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Figuras que solo se mueven a oscuras",
@@ -77,7 +77,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Sonidos propios dentro del juego",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Tu prueba de 20 minutos",
@@ -342,8 +342,8 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "La cala, ahora en versión terror",
-   "detalle": "Primero se cierra la que ya estaba casi lista. Después, a oscuras: las figuras solo avanzan cuando no las alumbras."
+   "que": "La cala en versión terror",
+   "detalle": "La primera versión ya se juega entera en las pruebas. Falta verla en pantalla. Ahora se hace la de terror: a oscuras, las figuras avanzan cuando no las alumbras."
   },
   {
    "que": "La historia pasa de 60 a 20 horas",
@@ -447,6 +447,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:12",
+   "titulo": "La primera cala ya se juega",
+   "texto": "Tres figuras, diez pistas, el cuaderno, el farol, los sonidos y la marea que te ahoga. Las pruebas automáticas la recorren entera sin fallos; falta verla en pantalla.",
+   "total": 6.3
+  },
   {
    "cuando": "2026-12-30 12:10",
    "titulo": "El pueblo, en versión terror",
