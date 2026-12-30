@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 11:37",
+ "actualizado": "2026-12-30 11:38",
  "total": 6.1,
  "siguiente": 1,
  "fases": [
@@ -328,8 +328,8 @@ window.PROGRESO = {
   {
    "nombre": "Sonidos de la cala",
    "total": 32,
-   "nota": "Solo los de la primera cala; el juego entero pedirá muchos más",
-   "hechas": 0
+   "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
+   "hechas": 32
   },
   {
    "nombre": "Bocetos en 3D",
@@ -346,10 +346,6 @@ window.PROGRESO = {
   {
    "que": "Materiales reales para la cala",
    "detalle": "Roca, arena y farol escaneados de verdad y libres de derechos. En Blender se preparan las algas, la sal de los Olvidados y la luz del agua."
-  },
-  {
-   "que": "Sonidos de la cala",
-   "detalle": "Mar, viento, pasos, farol, campanas y la voz del Olvidado."
   }
  ],
  "tuyo": [],
@@ -391,7 +387,60 @@ window.PROGRESO = {
    "alt": "Un vapor oxidado partido en dos bajo la luna, con Iria pequeña delante"
   }
  ],
+ "sonidos": [
+  {
+   "archivo": "retirada.mp3",
+   "titulo": "El mar se va",
+   "texto": "Baja durante 45 segundos hasta el silencio total. Al final, tres gotas."
+  },
+  {
+   "archivo": "vuelve.mp3",
+   "titulo": "El agua vuelve",
+   "texto": "La señal de que hay que correr."
+  },
+  {
+   "archivo": "campana.mp3",
+   "titulo": "Campanas hundidas",
+   "texto": "Avisan de que el mar regresa."
+  },
+  {
+   "archivo": "recordada.mp3",
+   "titulo": "Agua recordada",
+   "texto": "Lo que se oye donde ya no hay agua."
+  },
+  {
+   "archivo": "mar.mp3",
+   "titulo": "Mar cerca",
+   "texto": "Olas en la orilla de la cala."
+  },
+  {
+   "archivo": "farol.mp3",
+   "titulo": "El farol",
+   "texto": "Se enciende."
+  },
+  {
+   "archivo": "despierta.mp3",
+   "titulo": "Un Olvidado despierta",
+   "texto": "Voz provisional, hecha por ordenador."
+  },
+  {
+   "archivo": "nombre.mp3",
+   "titulo": "Un nombre bien dicho",
+   "texto": "La figura se calma."
+  },
+  {
+   "archivo": "pasos.mp3",
+   "titulo": "Pasos en la roca",
+   "texto": "También los hay en arena y en charco."
+  }
+ ],
  "avances": [
+  {
+   "cuando": "2026-12-30 11:38",
+   "titulo": "Ya se puede oír la cala",
+   "texto": "32 sonidos: el mar, la retirada, las campanas, el farol, los pasos y las voces provisionales. Nueve se escuchan en esta página.",
+   "total": 6.1
+  },
   {
    "cuando": "2026-12-30 11:37",
    "titulo": "Los seis bocetos, completos",
