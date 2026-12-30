@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:44",
- "total": 8.4,
+ "actualizado": "2026-12-30 12:50",
+ "total": 8.9,
  "siguiente": 1,
  "fases": [
   {
@@ -160,7 +160,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 17.4,
+   "hecho": 20.4,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -292,8 +292,8 @@ window.PROGRESO = {
   {
    "nombre": "Misiones con diálogos escritos",
    "total": 36,
-   "nota": "El prólogo y el primer acto enteros, y dos misiones de compañeros",
-   "hechas": 9
+   "nota": "El prólogo y los dos primeros actos enteros, y tres misiones de compañeros",
+   "hechas": 17
   },
   {
    "nombre": "Misiones que se pueden jugar",
@@ -345,7 +345,7 @@ window.PROGRESO = {
   },
   {
    "que": "Más diálogos",
-   "detalle": "El segundo acto: el bosque de algas."
+   "detalle": "El tercer acto: el barco partido, lo que pasó aquella noche y el faro."
   },
   {
    "que": "Materiales reales para la cala",
@@ -445,6 +445,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:50",
+   "titulo": "Diálogos del segundo acto",
+   "texto": "El bosque de algas y la última noche de Suso: cinco misiones más y una de compañeros, con 615 líneas nuevas. También se cuentan ya las misiones de compañeros, que antes faltaban en la suma.",
+   "total": 8.9
+  },
   {
    "cuando": "2026-12-30 12:44",
    "titulo": "La cala de terror ya se juega",
