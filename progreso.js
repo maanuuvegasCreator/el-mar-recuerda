@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 14:13",
- "total": 10.0,
+ "actualizado": "2026-12-30 14:18",
+ "total": 10.9,
  "siguiente": 1,
  "fases": [
   {
@@ -135,10 +135,14 @@ window.PROGRESO = {
    "que": "Los primeros 90 minutos, terminados",
    "puerta": "Lo prueban entre 5 y 10 personas y confirmas si seguimos con las 20 horas",
    "peso": 13,
-   "hecho": 7.7,
+   "hecho": 14.3,
    "puntos": [
     {
      "texto": "Diálogos del arranque",
+     "estado": "hecho"
+    },
+    {
+     "texto": "Planos de las seis primeras misiones",
      "estado": "hecho"
     },
     {
@@ -356,12 +360,12 @@ window.PROGRESO = {
    "detalle": "Se veía vacía. Se preparan restos del barco, maletas, redes, algas y rocas de verdad, y se colocan para que cuenten de quién era cada cosa."
   },
   {
-   "que": "Repaso de la historia",
-   "detalle": "Los diálogos están completos. Ahora se ajustan las fichas antiguas a lo que cuenta el juego."
+   "que": "El motor de las misiones",
+   "detalle": "Lo que hace que los personajes hablen, las misiones avancen y la partida se guarde."
   },
   {
-   "que": "Los primeros 90 minutos",
-   "detalle": "Planos de las seis primeras misiones: medidas, figuras, refugios y ritmo del miedo."
+   "que": "Cuánto dura de verdad",
+   "detalle": "Se cuentan los minutos de las 36 misiones, una por una, para saber si llegan a las 20 horas."
   }
  ],
  "tuyo": [],
@@ -491,6 +495,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 14:18",
+   "titulo": "Planos de las seis primeras misiones",
+   "texto": "Medidas, recorridos, figuras, refugios y ritmo del miedo, listos para montarlas en Unreal.",
+   "total": 10.9
+  },
   {
    "cuando": "2026-12-30 14:13",
    "titulo": "Noche, niebla y mando",
