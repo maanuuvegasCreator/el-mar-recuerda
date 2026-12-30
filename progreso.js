@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 14:52",
+ "actualizado": "2026-12-30 15:11",
  "total": 11.1,
  "siguiente": 1,
  "fases": [
@@ -430,25 +430,31 @@ window.PROGRESO = {
    "archivo": "cala_farol.jpg",
    "titulo": "Farol en alto",
    "texto": "La luz abre un círculo en la niebla. Mientras la alumbres, no se mueve.",
-   "alt": "Iria de espaldas alza el farol; en el círculo de luz, entre la niebla, una figura blanca quieta junto a una poza negra"
+   "alt": "Iria de espaldas alza el farol; en el círculo de luz, una figura blanca quieta sobre una roca, reflejada en una poza"
+  },
+  {
+   "archivo": "cala_roca.jpg",
+   "titulo": "Roca de verdad",
+   "texto": "La piedra y el suelo salen de una costa real escaneada. La figura todavía es provisional.",
+   "alt": "Iria con el farol ante una figura de sal de pie sobre una roca rugosa, en un suelo de barro y grava"
   },
   {
    "archivo": "cala_dos.jpg",
    "titulo": "Una a cada lado",
    "texto": "No puedes alumbrar a las dos.",
-   "alt": "Iria con el farol bajo entre dos figuras de sal en la niebla, una a cada lado; al fondo, dos ventanas encendidas"
+   "alt": "Iria con el farol bajo ante dos figuras de sal, una a cada lado, reflejadas en una poza oscura"
+  },
+  {
+   "archivo": "cala_suelo.jpg",
+   "titulo": "El fondo del mar",
+   "texto": "Barro, grava y dos muros hundidos. Aquí van los restos del barco, que aún no están puestos.",
+   "alt": "Iria de espaldas en una llanura de barro y grava, con dos hileras de muros al fondo"
   },
   {
    "archivo": "cala_mando.jpg",
    "titulo": "Teclado, ratón o mando",
    "texto": "Los botones en pantalla cambian según lo que uses. Esta pantalla sirve para comprobar el mando.",
    "alt": "Pantalla de prueba de un mando DualShock 4 con sus botones dibujados"
-  },
-  {
-   "archivo": "cala_nombres.jpg",
-   "titulo": "¿Quién fue?",
-   "texto": "Hay que decir el nombre sin que se apague la luz.",
-   "alt": "Iria a la izquierda ante una figura de sal y, a la derecha, un panel con seis nombres para elegir"
   }
  ],
  "metas": [
@@ -507,6 +513,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 15:11",
+   "titulo": "La cala ya tiene suelo de verdad",
+   "texto": "Barro, grava, charcos y roca de una costa escaneada, dentro del juego. Ahora entran las figuras nuevas y los casi cuatro mil restos del barco.",
+   "total": 11.1
+  },
   {
    "cuando": "2026-12-30 14:52",
    "titulo": "Las misiones ya funcionan por dentro",
