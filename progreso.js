@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 17:25",
- "total": 11.6,
+ "actualizado": "2026-12-30 20:08",
+ "total": 12.1,
  "siguiente": 1,
  "fases": [
   {
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 41.2,
+   "hecho": 52.9,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -85,7 +85,7 @@ window.PROGRESO = {
     },
     {
      "texto": "La cala vestida: rocas, algas y restos del barco",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Física: el agua empuja, las cosas pesan, ruedan y flotan",
@@ -122,15 +122,15 @@ window.PROGRESO = {
     },
     {
      "texto": "Luz, niebla y agua recordada en Unreal",
-     "estado": "falta"
+     "estado": "marcha"
     },
     {
      "texto": "Iria con modelo y animación finales",
-     "estado": "falta"
+     "estado": "marcha"
     },
     {
      "texto": "El Olvidado final",
-     "estado": "falta"
+     "estado": "marcha"
     },
     {
      "texto": "60 fps en tu portátil",
@@ -377,7 +377,7 @@ window.PROGRESO = {
   },
   {
    "que": "Física",
-   "detalle": "Que el agua empuje, que las cajas y las boyas pesen, floten y suenen, y que un golpe a oscuras atraiga a quien no debe."
+   "detalle": "Las reglas están hechas y probadas: agua que empuja, cajas y boyas que pesan, flotan y suenan. Ahora se conectan con Unreal."
   },
   {
    "que": "Que vaya fluido",
@@ -397,11 +397,11 @@ window.PROGRESO = {
   },
   {
    "que": "Caras para las figuras",
-   "detalle": "La de Manuela ya está aprobada: media cara de persona, media de sal agrietada. Ahora, el resto."
+   "detalle": "Manuela está casi lista: cara, tres posturas de pie, maleta y costras que se le caen. Falta aclararle la sal."
   },
   {
    "que": "El motor de las misiones",
-   "detalle": "Está escrito y pasa las pruebas, con subtítulos, elecciones y partidas guardadas. Falta verlo funcionar dentro de Unreal."
+   "detalle": "Ya está dentro del juego y pasa las pruebas en Unreal. Falta montar el escenario de la primera misión y jugarla entera."
   }
  ],
  "tuyo": [],
@@ -483,10 +483,22 @@ window.PROGRESO = {
  ],
  "metas": [
   {
+   "archivo": "manuela.jpg",
+   "titulo": "Manuela, de cerca",
+   "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Aún no se ha montado dentro del juego.",
+   "alt": "Dos primeros planos de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; en el segundo sostiene un hilo entre los dedos"
+  },
+  {
+   "archivo": "manuela_de_pie.jpg",
+   "titulo": "Se ha levantado",
+   "texto": "Las tres posturas con las que se te acerca cuando dejas de alumbrarla.",
+   "alt": "La misma mujer de pie en tres posturas ante unas rocas de noche: con la mano en alto, dando un paso y mirando hacia arriba, cubierta de sal por el lado izquierdo"
+  },
+  {
    "archivo": "rincon.jpg",
    "titulo": "Un rincón del fondo",
-   "texto": "Rocas y arena escaneadas de verdad. La figura de sal, las algas y la llama del farol están hechas por código.",
-   "alt": "De noche, una mujer de sal con pañuelo, toquilla y maleta, sin cara, de pie ante una poza; delante, un farol encendido y, detrás, algas altas como árboles"
+   "texto": "Rocas y arena escaneadas de verdad. La figura de sal es una prueba antigua, sin cara; las algas y la llama del farol están hechas por código.",
+   "alt": "De noche, una figura de sal con pañuelo, toquilla y maleta, de pie ante una poza; delante, un farol encendido y, detrás, algas altas como árboles"
   }
  ],
  "sonidos": [
@@ -537,6 +549,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 20:08",
+   "titulo": "Las misiones, dentro del juego",
+   "texto": "Menú, diálogos, decisiones y guardado funcionan ya en el mismo programa que la cala. Y Manuela tiene cara, cuerpo y tres posturas.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-30 17:25",
    "titulo": "Primera copia, jugada",
