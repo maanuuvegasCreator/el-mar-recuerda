@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 20:08",
+ "actualizado": "2026-12-30 21:13",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -373,15 +373,15 @@ window.PROGRESO = {
  "marcha": [
   {
    "que": "La segunda copia: una misión entera",
-   "detalle": "Con menú, diálogos, elección, pistas, una huida y un final que se guarda. Es «No son rocas»: la primera vez que Iria ve moverse a una figura."
+   "detalle": "«No son rocas» ya se juega de principio a fin en las pruebas, con teclado y con mando, sobre un suelo de cajas. Falta montar el sitio de verdad."
   },
   {
    "que": "Física",
-   "detalle": "Las reglas están hechas y probadas: agua que empuja, cajas y boyas que pesan, flotan y suenan. Ahora se conectan con Unreal."
+   "detalle": "Iria pesa, sube más despacio las cuestas, coge, empuja y tira cosas, y todo flota. Pasa casi todas sus pruebas dentro de Unreal."
   },
   {
    "que": "Que vaya fluido",
-   "detalle": "La primera copia iba a tirones. Desde ahora, ninguna sale sin medir antes que da 60 fotogramas por segundo."
+   "detalle": "La primera copia, medida a solas y con todo al máximo, da 62 fotogramas por segundo de media. Falta que no baje nunca de 60."
   },
   {
    "que": "Agua, luz y reflejos",
@@ -389,7 +389,7 @@ window.PROGRESO = {
   },
   {
    "que": "La imagen a la que queremos llegar",
-   "detalle": "Un solo rincón, la poza de Manuela, hecho con roca, arena y algas escaneadas. Con tu visto bueno, se monta igual en el juego."
+   "detalle": "La poza está terminada en imagen fija. Ahora se pasa al juego: agua, niebla, luz y rocas."
   },
   {
    "que": "Iria de verdad",
@@ -397,11 +397,11 @@ window.PROGRESO = {
   },
   {
    "que": "Caras para las figuras",
-   "detalle": "Manuela está casi lista: cara, tres posturas de pie, maleta y costras que se le caen. Falta aclararle la sal."
+   "detalle": "Manuela ya tiene cara, cuatro posturas y la sal blanca. La siguiente es Carme, la madre de Iria, que abre la misión cosiendo."
   },
   {
    "que": "El motor de las misiones",
-   "detalle": "Ya está dentro del juego y pasa las pruebas en Unreal. Falta montar el escenario de la primera misión y jugarla entera."
+   "detalle": "Diálogos, elecciones, guardado y menú pasan sus pruebas en Unreal. Lo siguiente: que los personajes reaccionen a lo que se dice."
   }
  ],
  "tuyo": [],
@@ -483,6 +483,12 @@ window.PROGRESO = {
  ],
  "metas": [
   {
+   "archivo": "poza.jpg",
+   "titulo": "La poza de Manuela",
+   "texto": "Así queremos que se vea el juego. Está hecha en Blender, no es una captura: ahora toca acercar Unreal a esto.",
+   "alt": "De noche, con luna, una mujer medio cubierta de sal cose sentada junto a una poza; un farol encendido en la orilla se refleja en el agua y, al fondo, los restos de un barco y una casa con una ventana encendida"
+  },
+  {
    "archivo": "manuela.jpg",
    "titulo": "Manuela, de cerca",
    "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Aún no se ha montado dentro del juego.",
@@ -493,12 +499,6 @@ window.PROGRESO = {
    "titulo": "Se ha levantado",
    "texto": "Las tres posturas con las que se te acerca cuando dejas de alumbrarla.",
    "alt": "La misma mujer de pie en tres posturas ante unas rocas de noche: con la mano en alto, dando un paso y mirando hacia arriba, cubierta de sal por el lado izquierdo"
-  },
-  {
-   "archivo": "rincon.jpg",
-   "titulo": "Un rincón del fondo",
-   "texto": "Rocas y arena escaneadas de verdad. La figura de sal es una prueba antigua, sin cara; las algas y la llama del farol están hechas por código.",
-   "alt": "De noche, una figura de sal con pañuelo, toquilla y maleta, de pie ante una poza; delante, un farol encendido y, detrás, algas altas como árboles"
   }
  ],
  "sonidos": [
@@ -549,6 +549,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 21:13",
+   "titulo": "La poza, y una misión de principio a fin",
+   "texto": "Ya hay una imagen de cómo queremos que se vea el juego. Y la primera misión entera se juega sola en las pruebas, del menú al final, con la física puesta.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-30 20:08",
    "titulo": "Las misiones, dentro del juego",
