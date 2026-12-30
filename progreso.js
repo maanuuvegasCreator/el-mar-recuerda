@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 21:13",
+ "actualizado": "2026-12-30 21:40",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -361,7 +361,7 @@ window.PROGRESO = {
    "nombre": "Sonidos de la cala",
    "total": 32,
    "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
-   "hechas": 32
+   "hechas": 41
   },
   {
    "nombre": "Bocetos en 3D",
@@ -373,7 +373,7 @@ window.PROGRESO = {
  "marcha": [
   {
    "que": "La segunda copia: una misión entera",
-   "detalle": "«No son rocas» ya se juega de principio a fin en las pruebas, con teclado y con mando, sobre un suelo de cajas. Falta montar el sitio de verdad."
+   "detalle": "«No son rocas» se juega de principio a fin en las pruebas, con la física puesta: 97 comprobaciones y ningún fallo. Falta montar el sitio de verdad, porque ahora el suelo son cajas."
   },
   {
    "que": "Física",
@@ -381,11 +381,11 @@ window.PROGRESO = {
   },
   {
    "que": "Que vaya fluido",
-   "detalle": "La primera copia, medida a solas y con todo al máximo, da 62 fotogramas por segundo de media. Falta que no baje nunca de 60."
+   "detalle": "La primera copia da 88 fotogramas por segundo de media en modo Calidad, y 62 con todo al máximo. Falta que no baje nunca de 60 al rato de jugar."
   },
   {
    "que": "Agua, luz y reflejos",
-   "detalle": "Una poza con fondo y orilla, cielo con luna, y las luces del pueblo temblando en lo mojado."
+   "detalle": "La poza con fondo y orilla, el cielo con luna y las luces en lo mojado están preparados. Falta montarlos dentro del juego."
   },
   {
    "que": "La imagen a la que queremos llegar",
@@ -401,7 +401,7 @@ window.PROGRESO = {
   },
   {
    "que": "El motor de las misiones",
-   "detalle": "Diálogos, elecciones, guardado y menú pasan sus pruebas en Unreal. Lo siguiente: que los personajes reaccionen a lo que se dice."
+   "detalle": "Diálogos, elecciones, guardado y menú pasan sus pruebas en Unreal. Los personajes ya reciben gestos según lo que se dice; falta verlos moverse."
   }
  ],
  "tuyo": [],
@@ -549,6 +549,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 21:40",
+   "titulo": "Una misión entera, con física",
+   "texto": "«No son rocas» se juega de principio a fin en las pruebas, con Iria cogiendo, empujando y tirando cosas. El agua, la luz y catorce objetos sueltos están listos para montarse en el juego.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-30 21:13",
    "titulo": "La poza, y una misión de principio a fin",
