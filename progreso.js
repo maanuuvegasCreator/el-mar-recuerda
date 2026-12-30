@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 11:30",
- "total": 6.0,
+ "actualizado": "2026-12-30 11:37",
+ "total": 6.1,
  "siguiente": 1,
  "fases": [
   {
@@ -90,11 +90,11 @@ window.PROGRESO = {
    "que": "La misma cala con la calidad final",
    "puerta": "60 fps en tu portátil y una captura que enseñarías con orgullo",
    "peso": 6,
-   "hecho": 14.1,
+   "hecho": 15.4,
    "puntos": [
     {
      "texto": "Bocetos del aspecto",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Plan de gráficos realistas",
@@ -334,8 +334,8 @@ window.PROGRESO = {
   {
    "nombre": "Bocetos en 3D",
    "total": 6,
-   "nota": "Marcan el aspecto que hay que alcanzar",
-   "hechas": 5
+   "nota": "Completos: marcan el aspecto que hay que alcanzar",
+   "hechas": 6
   }
  ],
  "marcha": [
@@ -350,14 +350,16 @@ window.PROGRESO = {
   {
    "que": "Sonidos de la cala",
    "detalle": "Mar, viento, pasos, farol, campanas y la voz del Olvidado."
-  },
-  {
-   "que": "La última imagen grande",
-   "detalle": "El mar retirándose de noche, visto desde la costa, con el faro."
   }
  ],
  "tuyo": [],
  "imagenes": [
+  {
+   "archivo": "faro.jpg",
+   "titulo": "El mar se va",
+   "texto": "Cada noche el agua se retira y deja kilómetros de fondo a la vista.",
+   "alt": "De noche, Iria mira desde una roca el fondo del mar al descubierto; al otro lado, un faro barre la costa"
+  },
   {
    "archivo": "juego.jpg",
    "titulo": "Jugando",
@@ -390,6 +392,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 11:37",
+   "titulo": "Los seis bocetos, completos",
+   "texto": "El último es el mar retirándose de noche, con el faro y el pueblo al fondo. Con estos seis queda fijado el aspecto del juego.",
+   "total": 6.1
+  },
   {
    "cuando": "2026-12-30 11:30",
    "titulo": "Decidido cómo serán los gráficos",
