@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 21:40",
+ "actualizado": "2026-12-30 22:49",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -361,7 +361,7 @@ window.PROGRESO = {
    "nombre": "Sonidos de la cala",
    "total": 32,
    "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
-   "hechas": 41
+   "hechas": 50
   },
   {
    "nombre": "Bocetos en 3D",
@@ -377,7 +377,7 @@ window.PROGRESO = {
   },
   {
    "que": "Física",
-   "detalle": "Iria pesa, sube más despacio las cuestas, coge, empuja y tira cosas, y todo flota. Pasa casi todas sus pruebas dentro de Unreal."
+   "detalle": "El farol cuelga y su luz va con él, las puertas pesan, un portazo atrae a las figuras y todo flota a su altura. Falta verlo en pantalla."
   },
   {
    "que": "Que vaya fluido",
@@ -393,11 +393,11 @@ window.PROGRESO = {
   },
   {
    "que": "Iria de verdad",
-   "detalle": "Ya tiene abrigo, pañuelo, botas y bolsa. Faltan las telas gastadas y mojadas, y que ande y corra dentro del juego."
+   "detalle": "Terminada con sus telas y sus 27 animaciones, a falta de un retoque en la espalda. Lo siguiente es meterla en el juego."
   },
   {
    "que": "Caras para las figuras",
-   "detalle": "Manuela ya tiene cara, cuatro posturas y la sal blanca. La siguiente es Carme, la madre de Iria, que abre la misión cosiendo."
+   "detalle": "Manuela ya tiene cara, cuatro posturas y la sal blanca. Carme, la madre de Iria, está hecha y se está animando."
   },
   {
    "que": "El motor de las misiones",
@@ -489,6 +489,12 @@ window.PROGRESO = {
    "alt": "De noche, con luna, una mujer medio cubierta de sal cose sentada junto a una poza; un farol encendido en la orilla se refleja en el agua y, al fondo, los restos de un barco y una casa con una ventana encendida"
   },
   {
+   "archivo": "iria.jpg",
+   "titulo": "Iria",
+   "texto": "La que sustituye al muñeco: abrigo de cuero mojado, pañuelo rojo y farol. Es el modelo del juego, fotografiado en Blender; falta verla dentro de Unreal.",
+   "alt": "De noche, una mujer con abrigo largo de cuero, pañuelo rojo y botas camina de espaldas por la arena mojada con un farol encendido en la mano; lleva una bolsa al costado"
+  },
+  {
    "archivo": "manuela.jpg",
    "titulo": "Manuela, de cerca",
    "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Aún no se ha montado dentro del juego.",
@@ -549,6 +555,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 22:49",
+   "titulo": "La nueva Iria",
+   "texto": "Ya está hecha la protagonista que sustituye al muñeco. La física nueva también está unida al juego: el farol cuelga, las puertas pesan y los portazos se oyen.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-30 21:40",
    "titulo": "Una misión entera, con física",
