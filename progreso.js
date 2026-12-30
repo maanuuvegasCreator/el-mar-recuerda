@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:50",
+ "actualizado": "2026-12-30 12:58",
  "total": 8.9,
  "siguiente": 1,
  "fases": [
@@ -8,7 +8,7 @@ window.PROGRESO = {
    "que": "Todo listo para que los agentes trabajen dentro de Unreal",
    "puerta": "Abres tú un ejecutable hecho por agentes",
    "peso": 2,
-   "hecho": 75.0,
+   "hecho": 87.5,
    "puntos": [
     {
      "texto": "Unreal 5.9 y herramientas instaladas",
@@ -36,7 +36,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Captura con la gráfica",
-     "estado": "falta"
+     "estado": "hecho"
     },
     {
      "texto": "Ejecutable que abres tú",
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 60.0,
+   "hecho": 54.5,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -70,6 +70,10 @@ window.PROGRESO = {
     {
      "texto": "Acercarse, alumbrar y decir su nombre",
      "estado": "hecho"
+    },
+    {
+     "texto": "Teclado y ratón, o mando de Xbox o PlayStation",
+     "estado": "marcha"
     },
     {
      "texto": "Se abre con JUGAR.bat y se ve bien",
@@ -340,8 +344,12 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "Ver la cala por primera vez",
-   "detalle": "La versión de terror ya se juega entera en las pruebas, sin imagen. Falta mirarla en pantalla y ajustar la luz y la niebla."
+   "que": "Que la cala dé miedo",
+   "detalle": "Ya se ha visto en pantalla. Se está oscureciendo la noche, metiendo niebla, haciendo visible el haz del farol y apartando la cámara para que Iria no tape a las figuras."
+  },
+  {
+   "que": "Mando y teclado",
+   "detalle": "Que la cala se juegue entera con los dos, y que en pantalla salgan los botones del que uses."
   },
   {
    "que": "Más diálogos",
@@ -397,6 +405,32 @@ window.PROGRESO = {
    "alt": "Un vapor oxidado partido en dos bajo la luna, con Iria pequeña delante"
   }
  ],
+ "capturas": [
+  {
+   "archivo": "cala_farol.jpg",
+   "titulo": "Farol en alto",
+   "texto": "Una figura en el borde de la luz. Mientras la alumbres, no se mueve.",
+   "alt": "Iria de espaldas alza el farol de noche en el fondo de la cala; delante, una figura blanca quieta junto a una poza"
+  },
+  {
+   "archivo": "cala_refugio.jpg",
+   "titulo": "A Laxe Alta",
+   "texto": "Un refugio: aquí no llega el mar.",
+   "alt": "Iria con el farol en lo alto de una roca, bajo un poste con luz; al fondo, el mar vacío y otro refugio"
+  },
+  {
+   "archivo": "cala_pasillo.jpg",
+   "titulo": "El pasillo",
+   "texto": "Un paso estrecho entre las peñas.",
+   "alt": "Iria entre dos paredes de roca iluminadas por el farol; al fondo, un hueco con cielo azul oscuro"
+  },
+  {
+   "archivo": "cala_nombres.jpg",
+   "titulo": "¿Quién fue?",
+   "texto": "Hay que decir el nombre sin que se apague la luz.",
+   "alt": "Panel con seis nombres para elegir mientras Iria está ante una figura de sal"
+  }
+ ],
  "sonidos": [
   {
    "archivo": "retirada.mp3",
@@ -445,6 +479,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:58",
+   "titulo": "Primera imagen del juego",
+   "texto": "La cala ya se ha visto en pantalla y hay cuatro capturas de verdad. Funciona con soltura en el portátil. Ahora toca oscurecerla, meterle niebla y dejarla lista para teclado y mando.",
+   "total": 8.9
+  },
   {
    "cuando": "2026-12-30 12:50",
    "titulo": "Diálogos del segundo acto",

@@ -79,8 +79,9 @@ ul,ol{list-style:none;margin:0;padding:0}
 <div><h2>En esto se trabaja ahora</h2><ul class="now" id="now"></ul></div>
 <div class="you"><h3>Lo que te toca a ti</h3><ul id="you"></ul></div>
 </div></section>
-<section class="band"><div class="in"><h2>Bocetos: así no se verá el juego</h2><p style="margin-top:12px">Sirven para decidir la luz, la composición y el ambiente. Los muñecos y las casas son provisionales; el juego irá con materiales y personajes realistas. Las capturas de verdad saldrán aquí en cuanto las haya.</p><div class="gal" id="gal"></div></div></section>
-<section class="band mid"><div class="in"><h2>Lo que se va oyendo</h2><p class="fine" style="margin-top:12px">Primeros sonidos de la cala, hechos por ordenador. Mejor con cascos. Aquí suenan más alto que en el juego.</p><ul class="oir" id="oir"></ul></div></section>
+<section class="band"><div class="in"><h2>El juego, ahora mismo</h2><p style="margin-top:12px">Capturas de verdad de la primera cala, el 30 de diciembre. Las formas son provisionales y sin texturas: esta versión es para ver si da miedo.</p><div class="gal" id="cap"></div></div></section>
+<section class="band mid"><div class="in"><h2>Bocetos: así no se verá el juego</h2><p style="margin-top:12px">Sirven para decidir la luz, la composición y el ambiente. Los muñecos y las casas son provisionales; el juego irá con materiales y personajes realistas.</p><div class="gal" id="gal"></div></div></section>
+<section class="band"><div class="in"><h2>Lo que se va oyendo</h2><p class="fine" style="margin-top:12px">Primeros sonidos de la cala, hechos por ordenador. Mejor con cascos. Aquí suenan más alto que en el juego.</p><ul class="oir" id="oir"></ul></div></section>
 <section class="band light"><div class="in"><h2>Pieza a pieza</h2><div class="pz" id="pz"></div></div></section>
 <section class="band"><div class="in"><h2>Las ocho fases</h2><ol class="ph" id="ph"></ol></div></section>
 <section class="band light"><div class="in"><h2>Cada avance</h2><ol class="log" id="log"></ol>
@@ -106,7 +107,9 @@ const draw=d=>{
   $('now').innerHTML=d.marcha.map(x=>`<li><b>${e(x.que)}</b><p>${e(x.detalle)}</p></li>`).join('')||'<li>Nada en marcha ahora mismo.</li>';
   $('you').innerHTML=d.tuyo.map(x=>`<li>${e(x)}</li>`).join('');
   $('you').parentNode.hidden=!d.tuyo.length;
-  $('gal').innerHTML=d.imagenes.map(i=>`<figure><img src="img/${e(i.archivo)}?v=${encodeURIComponent(d.actualizado)}" loading="lazy" alt="${e(i.alt)}"><figcaption><b>${e(i.titulo)}</b>${i.captura?'':'Boceto. '}${e(i.texto)}</figcaption></figure>`).join('');
+  const fig=(i,pre)=>`<figure><img src="img/${e(i.archivo)}?v=${encodeURIComponent(d.actualizado)}" loading="lazy" alt="${e(i.alt)}"><figcaption><b>${e(i.titulo)}</b>${pre}${e(i.texto)}</figcaption></figure>`;
+  $('cap').innerHTML=d.capturas.map(i=>fig(i,'')).join('');
+  $('gal').innerHTML=d.imagenes.map(i=>fig(i,'Boceto. ')).join('');
   $('oir').innerHTML=d.sonidos.map(s=>`<li><b>${e(s.titulo)}</b>${e(s.texto)}<audio controls preload="none" src="sonido/${e(s.archivo)}" aria-label="${e(s.titulo)}"></audio></li>`).join('');
   $('pz').innerHTML=d.piezas.map(p=>`<div style="display:block"><div><b>${e(p.nombre)}</b><span class="n">${num(p.hechas)} / ${num(p.total)}</span></div>${bar(Math.min(100,100*p.hechas/p.total))}<p>${e(p.nota)}</p></div>`).join('');
   $('ph').innerHTML=d.fases.map((f,i)=>{
