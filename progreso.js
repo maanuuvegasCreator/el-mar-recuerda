@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 15:46",
+ "actualizado": "2026-12-30 16:43",
  "total": 11.9,
  "siguiente": 1,
  "fases": [
@@ -364,28 +364,28 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
+   "que": "La primera copia para jugar",
+   "detalle": "La cala entera, de noche, para abrirla con doble clic. Sirve para saber si da miedo y si se maneja bien; los gráficos no son los finales."
+  },
+  {
+   "que": "Agua, luz y reflejos",
+   "detalle": "Una poza con fondo y orilla, cielo con luna, y las luces del pueblo temblando en lo mojado."
+  },
+  {
    "que": "La imagen a la que queremos llegar",
    "detalle": "Un solo rincón, la poza de Manuela, hecho con roca, arena y algas escaneadas. Con tu visto bueno, se monta igual en el juego."
   },
   {
-   "que": "Que se vea el detalle",
-   "detalle": "La noche estaba tan oscura que tapaba el paisaje. Más luna, más niebla clara y un farol que llega más lejos, sin perder el miedo."
-  },
-  {
    "que": "Iria de verdad",
-   "detalle": "Abrigo encerado, pañuelo, cara, manos y animaciones, en lugar del muñeco provisional."
+   "detalle": "Ya tiene abrigo, pañuelo, botas y bolsa. Faltan las telas gastadas y mojadas, y que ande y corra dentro del juego."
   },
   {
    "que": "Caras para las figuras",
-   "detalle": "Dejan de ser maniquíes: una persona medio borrada por la sal, distinta en cada caso."
-  },
-  {
-   "que": "Llenar la cala y el horizonte",
-   "detalle": "Casi cuatro mil restos del barco, algas, piezas grandes entre la niebla y un pueblo con casas de verdad."
+   "detalle": "La de Manuela ya está aprobada: media cara de persona, media de sal agrietada. Ahora, el resto."
   },
   {
    "que": "El motor de las misiones",
-   "detalle": "Las reglas ya funcionan: una misión entera se juega sola en las pruebas. Ahora se mete en Unreal, con subtítulos, elecciones y partidas guardadas."
+   "detalle": "Está escrito y pasa las pruebas, con subtítulos, elecciones y partidas guardadas. Falta verlo funcionar dentro de Unreal."
   }
  ],
  "tuyo": [],
@@ -437,26 +437,26 @@ window.PROGRESO = {
   {
    "archivo": "cala_farol.jpg",
    "titulo": "Farol en alto",
-   "texto": "La luz abre un círculo en la niebla. Mientras la alumbres, no se mueve.",
-   "alt": "Iria de espaldas alza el farol; en el círculo de luz, una figura blanca quieta sobre una roca, reflejada en una poza"
+   "texto": "La luz abre un círculo en la niebla. Mientras la alumbres, no se mueve. Iria es todavía un muñeco provisional.",
+   "alt": "De noche, Iria de espaldas alza un farol; al otro lado de una poza, una mujer de sal sentada cosiendo se refleja en el agua, entre rocas, algas y un campanario con luz al fondo"
   },
   {
-   "archivo": "cala_roca.jpg",
-   "titulo": "Roca de verdad",
-   "texto": "La piedra y el suelo salen de una costa real escaneada. La figura todavía es provisional.",
-   "alt": "Iria con el farol ante una figura de sal de pie sobre una roca rugosa, en un suelo de barro y grava"
+   "archivo": "cala_nombres.jpg",
+   "titulo": "¿Quién fue?",
+   "texto": "Has juntado las pistas. Ahora hay que decir un nombre, y acertar.",
+   "alt": "Iria con el farol ante una mujer de sal que cose junto a una maleta abierta; a la derecha, una lista de seis nombres con su oficio, edad y destino"
   },
   {
    "archivo": "cala_dos.jpg",
    "titulo": "Una a cada lado",
    "texto": "No puedes alumbrar a las dos.",
-   "alt": "Iria con el farol bajo ante dos figuras de sal, una a cada lado, reflejadas en una poza oscura"
+   "alt": "Iria con el farol bajo ante dos figuras de sal, una sentada y otra de pie con una maleta, entre algas, redes y restos; al fondo, las luces de un pueblo en la niebla"
   },
   {
    "archivo": "cala_suelo.jpg",
-   "titulo": "El fondo del mar",
-   "texto": "Barro, grava y dos muros hundidos. Aquí van los restos del barco, que aún no están puestos.",
-   "alt": "Iria de espaldas en una llanura de barro y grava, con dos hileras de muros al fondo"
+   "titulo": "La rampa del puerto",
+   "texto": "Por aquí se baja al fondo cuando el mar se retira.",
+   "alt": "Iria de espaldas en una rampa de losas con cabos y redes; delante, dos muros bajos y el fondo del mar entre la niebla"
   },
   {
    "archivo": "cala_mando.jpg",
@@ -521,6 +521,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 16:43",
+   "titulo": "La cala se ha llenado",
+   "texto": "Algas, redes, maletas, restos del barco y un pueblo con luces entre la niebla. El farol ya tiene llama. Lo siguiente: agua de verdad, reflejos y la primera copia para jugar.",
+   "total": 11.9
+  },
   {
    "cuando": "2026-12-30 15:46",
    "titulo": "Dibujados el primer susto y el primer jefe",
