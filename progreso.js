@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:37",
- "total": 7.6,
+ "actualizado": "2026-12-30 12:44",
+ "total": 8.4,
  "siguiente": 1,
  "fases": [
   {
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 40.0,
+   "hecho": 60.0,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -65,14 +65,14 @@ window.PROGRESO = {
     },
     {
      "texto": "Figuras que solo se mueven a oscuras",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Acercarse, alumbrar y decir su nombre",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
-     "texto": "Se abre con JUGAR.bat",
+     "texto": "Se abre con JUGAR.bat y se ve bien",
      "estado": "marcha"
     },
     {
@@ -340,8 +340,8 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "La cala en versión terror",
-   "detalle": "La primera versión ya se juega entera en las pruebas. Falta verla en pantalla. Ahora se hace la de terror: a oscuras, las figuras avanzan cuando no las alumbras."
+   "que": "Ver la cala por primera vez",
+   "detalle": "La versión de terror ya se juega entera en las pruebas, sin imagen. Falta mirarla en pantalla y ajustar la luz y la niebla."
   },
   {
    "que": "Más diálogos",
@@ -445,6 +445,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:44",
+   "titulo": "La cala de terror ya se juega",
+   "texto": "A oscuras, las figuras siguen tu rastro por toda la cala y se quedan clavadas en cuanto las alumbras. Las pruebas la recorren entera; falta verla en pantalla.",
+   "total": 8.4
+  },
   {
    "cuando": "2026-12-30 12:37",
    "titulo": "El primer acto ya tiene todos sus diálogos",
