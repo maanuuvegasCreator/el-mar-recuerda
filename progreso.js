@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 15:20",
- "total": 11.1,
+ "actualizado": "2026-12-30 15:24",
+ "total": 11.9,
  "siguiente": 1,
  "fases": [
   {
@@ -180,7 +180,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 26.3,
+   "hecho": 31.6,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -200,7 +200,7 @@ window.PROGRESO = {
     },
     {
      "texto": "Quince bajadas con historia, escritas",
-     "estado": "marcha"
+     "estado": "hecho"
     },
     {
      "texto": "Misiones jugables en gris",
@@ -517,6 +517,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 15:24",
+   "titulo": "Las quince bajadas, escritas",
+   "texto": "Los 131 pasajeros tienen ya su escena. En la última, Iria hace fotos a oscuras y, en cada fogonazo, hay más figuras detrás.",
+   "total": 11.9
+  },
   {
    "cuando": "2026-12-30 15:11",
    "titulo": "La cala ya tiene suelo de verdad",
