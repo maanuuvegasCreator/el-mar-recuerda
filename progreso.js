@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 13:06",
- "total": 9.3,
+ "actualizado": "2026-12-30 13:23",
+ "total": 9.6,
  "siguiente": 1,
  "fases": [
   {
@@ -164,7 +164,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 22.8,
+   "hecho": 25.1,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -296,8 +296,8 @@ window.PROGRESO = {
   {
    "nombre": "Misiones con diálogos escritos",
    "total": 36,
-   "nota": "El prólogo y los tres primeros actos enteros, y cuatro misiones de compañeros",
-   "hechas": 23
+   "nota": "El prólogo y los cuatro primeros actos enteros, y cinco misiones de compañeros. Falta el final",
+   "hechas": 29
   },
   {
    "nombre": "Misiones que se pueden jugar",
@@ -353,7 +353,7 @@ window.PROGRESO = {
   },
   {
    "que": "Más diálogos",
-   "detalle": "El cuarto acto: el pueblo hundido."
+   "detalle": "El final del juego: las últimas cuatro misiones y tres de compañeros."
   },
   {
    "que": "Materiales reales para la cala",
@@ -479,6 +479,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 13:23",
+   "titulo": "Diálogos del cuarto acto",
+   "texto": "El pueblo hundido: cinco misiones más y una de compañeros, con 574 líneas nuevas. Ya van 29 misiones de 36; solo falta el final.",
+   "total": 9.6
+  },
   {
    "cuando": "2026-12-30 13:06",
    "titulo": "Diálogos del tercer acto",
