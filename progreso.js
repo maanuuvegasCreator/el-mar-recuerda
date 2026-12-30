@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 14:18",
+ "actualizado": "2026-12-30 14:29",
  "total": 10.9,
  "siguiente": 1,
  "fases": [
@@ -133,7 +133,7 @@ window.PROGRESO = {
   {
    "nombre": "Prueba completa",
    "que": "Los primeros 90 minutos, terminados",
-   "puerta": "Lo prueban entre 5 y 10 personas y confirmas si seguimos con las 20 horas",
+   "puerta": "Lo prueban entre 5 y 10 personas y decides cuánto dura el juego",
    "peso": 13,
    "hecho": 14.3,
    "puntos": [
@@ -298,7 +298,7 @@ window.PROGRESO = {
   {
    "nombre": "Misiones diseñadas para el juego de terror",
    "total": 36,
-   "nota": "28 de historia, que suman 15 horas, y 8 de compañeros. El resto son nombres y barcos",
+   "nota": "28 de historia y 8 de compañeros. El resto son nombres y barcos",
    "hechas": 36
   },
   {
@@ -364,8 +364,8 @@ window.PROGRESO = {
    "detalle": "Lo que hace que los personajes hablen, las misiones avancen y la partida se guarde."
   },
   {
-   "que": "Cuánto dura de verdad",
-   "detalle": "Se cuentan los minutos de las 36 misiones, una por una, para saber si llegan a las 20 horas."
+   "que": "Quince bajadas con historia",
+   "detalle": "Salidas cortas al fondo para encontrar los nombres que faltan. Cada una con su sitio, su gente y su miedo, para que ninguna repita a otra."
   }
  ],
  "tuyo": [],
@@ -496,6 +496,12 @@ window.PROGRESO = {
  ],
  "avances": [
   {
+   "cuando": "2026-12-30 14:29",
+   "titulo": "Cuánto dura, contado",
+   "texto": "Se han contado los minutos de las 36 misiones. Faltaba contenido entre misión y misión, así que se escriben quince salidas cortas al fondo, cada una con su propia historia.",
+   "total": 10.9
+  },
+  {
    "cuando": "2026-12-30 14:18",
    "titulo": "Planos de las seis primeras misiones",
    "texto": "Medidas, recorridos, figuras, refugios y ritmo del miedo, listos para montarlas en Unreal.",
@@ -557,7 +563,7 @@ window.PROGRESO = {
   },
   {
    "cuando": "2026-12-30 12:27",
-   "titulo": "La historia ya cabe en 20 horas",
+   "titulo": "36 misiones, cada una con su miedo",
    "texto": "36 misiones en vez de 62, con un miedo distinto en cada una: cuatro tipos de figura, un jefe por acto y tres sustos contados. Los 131 pasajeros se quedan.",
    "total": 7.5
   },
