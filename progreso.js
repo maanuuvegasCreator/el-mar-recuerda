@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 14:29",
- "total": 10.9,
+ "actualizado": "2026-12-30 14:52",
+ "total": 11.1,
  "siguiente": 1,
  "fases": [
   {
@@ -135,7 +135,7 @@ window.PROGRESO = {
    "que": "Los primeros 90 minutos, terminados",
    "puerta": "Lo prueban entre 5 y 10 personas y decides cuánto dura el juego",
    "peso": 13,
-   "hecho": 14.3,
+   "hecho": 17.6,
    "puntos": [
     {
      "texto": "Diálogos del arranque",
@@ -144,6 +144,14 @@ window.PROGRESO = {
     {
      "texto": "Planos de las seis primeras misiones",
      "estado": "hecho"
+    },
+    {
+     "texto": "Motor de misiones: diálogos, elecciones y guardado",
+     "estado": "hecho"
+    },
+    {
+     "texto": "El motor de misiones, dentro de Unreal",
+     "estado": "marcha"
     },
     {
      "texto": "Seis misiones jugables",
@@ -172,7 +180,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 27.8,
+   "hecho": 26.3,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -189,6 +197,10 @@ window.PROGRESO = {
     {
      "texto": "Diálogos de todas las misiones",
      "estado": "hecho"
+    },
+    {
+     "texto": "Quince bajadas con historia, escritas",
+     "estado": "marcha"
     },
     {
      "texto": "Misiones jugables en gris",
@@ -361,7 +373,7 @@ window.PROGRESO = {
   },
   {
    "que": "El motor de las misiones",
-   "detalle": "Lo que hace que los personajes hablen, las misiones avancen y la partida se guarde."
+   "detalle": "Las reglas ya funcionan: una misión entera se juega sola en las pruebas. Ahora se mete en Unreal, con subtítulos, elecciones y partidas guardadas."
   },
   {
    "que": "Quince bajadas con historia",
@@ -495,6 +507,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 14:52",
+   "titulo": "Las misiones ya funcionan por dentro",
+   "texto": "Un programa ha jugado solo una misión completa de quince maneras distintas, también haciéndolo todo mal, y ha recorrido las 36 sin quedarse atascado. Además, están escritas las tres primeras bajadas con historia.",
+   "total": 11.1
+  },
   {
    "cuando": "2026-12-30 14:29",
    "titulo": "Cuánto dura, contado",
