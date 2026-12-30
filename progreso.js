@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 15:24",
+ "actualizado": "2026-12-30 15:46",
  "total": 11.9,
  "siguiente": 1,
  "fases": [
@@ -364,6 +364,10 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
+   "que": "La imagen a la que queremos llegar",
+   "detalle": "Un solo rincón, la poza de Manuela, hecho con roca, arena y algas escaneadas. Con tu visto bueno, se monta igual en el juego."
+  },
+  {
    "que": "Que se vea el detalle",
    "detalle": "La noche estaba tan oscura que tapaba el paisaje. Más luna, más niebla clara y un farol que llega más lejos, sin perder el miedo."
   },
@@ -517,6 +521,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 15:46",
+   "titulo": "Dibujados el primer susto y el primer jefe",
+   "texto": "Planos metro a metro de tres misiones más: una noche con el pueblo entero en la taberna, la persecución donde cae el primer susto y una figura enorme a la que la luz no para.",
+   "total": 11.9
+  },
   {
    "cuando": "2026-12-30 15:24",
    "titulo": "Las quince bajadas, escritas",
