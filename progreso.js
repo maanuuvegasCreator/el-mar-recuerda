@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 15:11",
+ "actualizado": "2026-12-30 15:20",
  "total": 11.1,
  "siguiente": 1,
  "fases": [
@@ -364,20 +364,24 @@ window.PROGRESO = {
  ],
  "marcha": [
   {
-   "que": "Meter las piezas realistas en el juego",
-   "detalle": "Roca y arena escaneadas, la figura de sal, las algas y el farol, dentro de Unreal."
+   "que": "Que se vea el detalle",
+   "detalle": "La noche estaba tan oscura que tapaba el paisaje. Más luna, más niebla clara y un farol que llega más lejos, sin perder el miedo."
   },
   {
-   "que": "Llenar la cala",
-   "detalle": "Se veía vacía. Se preparan restos del barco, maletas, redes, algas y rocas de verdad, y se colocan para que cuenten de quién era cada cosa."
+   "que": "Iria de verdad",
+   "detalle": "Abrigo encerado, pañuelo, cara, manos y animaciones, en lugar del muñeco provisional."
+  },
+  {
+   "que": "Caras para las figuras",
+   "detalle": "Dejan de ser maniquíes: una persona medio borrada por la sal, distinta en cada caso."
+  },
+  {
+   "que": "Llenar la cala y el horizonte",
+   "detalle": "Casi cuatro mil restos del barco, algas, piezas grandes entre la niebla y un pueblo con casas de verdad."
   },
   {
    "que": "El motor de las misiones",
    "detalle": "Las reglas ya funcionan: una misión entera se juega sola en las pruebas. Ahora se mete en Unreal, con subtítulos, elecciones y partidas guardadas."
-  },
-  {
-   "que": "Quince bajadas con historia",
-   "detalle": "Salidas cortas al fondo para encontrar los nombres que faltan. Cada una con su sitio, su gente y su miedo, para que ninguna repita a otra."
   }
  ],
  "tuyo": [],
