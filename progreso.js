@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 13:58",
- "total": 10.0,
+ "actualizado": "2026-12-30 14:01",
+ "total": 9.7,
  "siguiente": 1,
  "fases": [
   {
@@ -49,7 +49,7 @@ window.PROGRESO = {
    "que": "Una cala a oscuras con marea, figuras de sal y un farol que se gasta",
    "puerta": "Juegas 20 minutos y quieres repetir",
    "peso": 4,
-   "hecho": 54.5,
+   "hecho": 46.2,
    "puntos": [
     {
      "texto": "Reglas de la marea y de los nombres",
@@ -82,6 +82,10 @@ window.PROGRESO = {
     {
      "texto": "Sonidos propios dentro del juego",
      "estado": "hecho"
+    },
+    {
+     "texto": "La cala vestida: rocas, algas y restos del barco",
+     "estado": "marcha"
     },
     {
      "texto": "Tu prueba de 20 minutos",
@@ -348,16 +352,16 @@ window.PROGRESO = {
    "detalle": "Ya se ha visto en pantalla. Se está oscureciendo la noche, metiendo niebla, haciendo visible el haz del farol y apartando la cámara para que Iria no tape a las figuras."
   },
   {
+   "que": "Llenar la cala",
+   "detalle": "Se veía vacía. Se preparan restos del barco, maletas, redes, algas y rocas de verdad, y se colocan para que cuenten de quién era cada cosa."
+  },
+  {
    "que": "Mando y teclado",
    "detalle": "Que la cala se juegue entera con los dos, y que en pantalla salgan los botones del que uses."
   },
   {
    "que": "Repaso de la historia",
    "detalle": "Los diálogos están completos. Ahora se ajustan las fichas antiguas a lo que cuenta el juego."
-  },
-  {
-   "que": "Materiales reales para la cala",
-   "detalle": "Hechas en Blender: figura de sal, algas, farol, rocas y arena. Ahora toca meterlas en Unreal."
   }
  ],
  "tuyo": [],
