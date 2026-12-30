@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:08",
+ "actualizado": "2026-12-30 12:10",
  "total": 5.1,
  "siguiente": 1,
  "fases": [
@@ -335,9 +335,9 @@ window.PROGRESO = {
   },
   {
    "nombre": "Bocetos en 3D",
-   "total": 6,
+   "total": 7,
    "nota": "Completos: marcan el aspecto que hay que alcanzar",
-   "hechas": 6
+   "hechas": 7
   }
  ],
  "marcha": [
@@ -356,6 +356,12 @@ window.PROGRESO = {
  ],
  "tuyo": [],
  "imagenes": [
+  {
+   "archivo": "terror.jpg",
+   "titulo": "No se mueven mientras las alumbras",
+   "texto": "El pueblo a oscuras. Iria ve a las de delante; a la que tiene detrás, no.",
+   "alt": "De noche y bajo la lluvia, Iria alza un farol en una plaza a oscuras llena de figuras de sal quietas que la miran; una más está detrás de ella, muy cerca"
+  },
   {
    "archivo": "faro.jpg",
    "titulo": "El mar se va",
@@ -441,6 +447,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:10",
+   "titulo": "El pueblo, en versión terror",
+   "texto": "La primera imagen del juego nuevo: la plaza a oscuras y las figuras quietas mirando a Iria.",
+   "total": 5.1
+  },
   {
    "cuando": "2026-12-30 12:08",
    "titulo": "Será un juego de terror de 20 horas",
