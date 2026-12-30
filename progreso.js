@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:12",
- "total": 6.3,
+ "actualizado": "2026-12-30 12:27",
+ "total": 7.5,
  "siguiente": 1,
  "fases": [
   {
@@ -160,7 +160,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 8.3,
+   "hecho": 16.2,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -172,11 +172,11 @@ window.PROGRESO = {
     },
     {
      "texto": "Misiones adaptadas a terror",
-     "estado": "falta"
+     "estado": "hecho"
     },
     {
      "texto": "Diálogos de todas las misiones",
-     "estado": "falta"
+     "estado": "marcha"
     },
     {
      "texto": "Misiones jugables en gris",
@@ -285,21 +285,19 @@ window.PROGRESO = {
   },
   {
    "nombre": "Misiones diseñadas para el juego de terror",
-   "total": 33,
-   "nota": "Había 62 para un juego de 60 horas. Se están adaptando a 20",
-   "en_revision": true,
-   "hechas": 0
+   "total": 36,
+   "nota": "28 de historia, que suman 15 horas, y 8 de compañeros. El resto son nombres y barcos",
+   "hechas": 36
   },
   {
    "nombre": "Misiones con diálogos escritos",
-   "total": 33,
-   "nota": "Las seis primeras están escritas y se repasan con el tono nuevo",
-   "en_revision": true,
-   "hechas": 0
+   "total": 36,
+   "nota": "Las seis primeras, ya con el tono de terror",
+   "hechas": 6
   },
   {
    "nombre": "Misiones que se pueden jugar",
-   "total": 33,
+   "total": 36,
    "hechas": 0,
    "nota": "Empiezan cuando la cala dé miedo de verdad"
   },
@@ -346,8 +344,8 @@ window.PROGRESO = {
    "detalle": "La primera versión ya se juega entera en las pruebas. Falta verla en pantalla. Ahora se hace la de terror: a oscuras, las figuras avanzan cuando no las alumbras."
   },
   {
-   "que": "La historia pasa de 60 a 20 horas",
-   "detalle": "De 62 misiones a unas 33. Se quedan los giros importantes y los 131 pasajeros; se van los recados."
+   "que": "Más diálogos",
+   "detalle": "El resto del primer acto y las primeras misiones de compañeros."
   },
   {
    "que": "Materiales reales para la cala",
@@ -447,6 +445,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 12:27",
+   "titulo": "La historia ya cabe en 20 horas",
+   "texto": "36 misiones en vez de 62, con un miedo distinto en cada una: cuatro tipos de figura, un jefe por acto y tres sustos contados. Los 131 pasajeros se quedan.",
+   "total": 7.5
+  },
   {
    "cuando": "2026-12-30 12:12",
    "titulo": "La primera cala ya se juega",
