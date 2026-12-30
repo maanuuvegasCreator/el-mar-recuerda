@@ -1,6 +1,6 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 12:58",
- "total": 8.9,
+ "actualizado": "2026-12-30 13:06",
+ "total": 9.3,
  "siguiente": 1,
  "fases": [
   {
@@ -164,7 +164,7 @@ window.PROGRESO = {
    "que": "El juego entero de principio a fin, en gris y con textos",
    "puerta": "La historia funciona y da miedo sin gráficos",
    "peso": 15,
-   "hecho": 20.4,
+   "hecho": 22.8,
    "puntos": [
     {
      "texto": "Historia y cronología",
@@ -296,8 +296,8 @@ window.PROGRESO = {
   {
    "nombre": "Misiones con diálogos escritos",
    "total": 36,
-   "nota": "El prólogo y los dos primeros actos enteros, y tres misiones de compañeros",
-   "hechas": 17
+   "nota": "El prólogo y los tres primeros actos enteros, y cuatro misiones de compañeros",
+   "hechas": 23
   },
   {
    "nombre": "Misiones que se pueden jugar",
@@ -353,7 +353,7 @@ window.PROGRESO = {
   },
   {
    "que": "Más diálogos",
-   "detalle": "El tercer acto: el barco partido, lo que pasó aquella noche y el faro."
+   "detalle": "El cuarto acto: el pueblo hundido."
   },
   {
    "que": "Materiales reales para la cala",
@@ -479,6 +479,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-30 13:06",
+   "titulo": "Diálogos del tercer acto",
+   "texto": "El barco partido, la noche del naufragio y la luz del cabo: cinco misiones más y una de compañeros, con 646 líneas nuevas. Ya van 23 misiones de 36.",
+   "total": 9.3
+  },
   {
    "cuando": "2026-12-30 12:58",
    "titulo": "Primera imagen del juego",
