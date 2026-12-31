@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-30 22:49",
+ "actualizado": "2026-12-31 11:07",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -358,8 +358,8 @@ window.PROGRESO = {
    "nota": "Cinco faros, que son los refugios, y seis barcos opcionales"
   },
   {
-   "nombre": "Sonidos de la cala",
-   "total": 32,
+   "nombre": "Sonidos de la cala y de la primera misión",
+   "total": 50,
    "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
    "hechas": 50
   },
@@ -373,35 +373,23 @@ window.PROGRESO = {
  "marcha": [
   {
    "que": "La segunda copia: una misión entera",
-   "detalle": "«No son rocas» se juega de principio a fin en las pruebas, con la física puesta: 97 comprobaciones y ningún fallo. Falta montar el sitio de verdad, porque ahora el suelo son cajas."
+   "detalle": "«No son rocas» ya se juega de principio a fin en las pruebas, en su sitio de verdad. No se entrega hasta que esté vestida y medida."
   },
   {
-   "que": "Física",
-   "detalle": "El farol cuelga y su luz va con él, las puertas pesan, un portazo atrae a las figuras y todo flota a su altura. Falta verlo en pantalla."
+   "que": "Vestir la misión",
+   "detalle": "La calle y Carme están dentro. La playa está lista para montarse. En marcha: la cocina, los riscos, la luz y los cercos de sal."
   },
   {
    "que": "Que vaya fluido",
-   "detalle": "La primera copia da 88 fotogramas por segundo de media en modo Calidad, y 62 con todo al máximo. Falta que no baje nunca de 60 al rato de jugar."
+   "detalle": "La primera copia da 88 fotogramas por segundo de media en modo Calidad. Se está midiendo la misión nueva y buscando de dónde salen los tirones."
   },
   {
-   "que": "Agua, luz y reflejos",
-   "detalle": "La poza con fondo y orilla, el cielo con luna y las luces en lo mojado están preparados. Falta montarlos dentro del juego."
+   "que": "Física",
+   "detalle": "El farol cuelga y su luz va con él, las puertas pesan, un portazo atrae a las figuras y todo flota a su altura. Falta que lo pruebes tú."
   },
   {
-   "que": "La imagen a la que queremos llegar",
-   "detalle": "La poza está terminada en imagen fija. Ahora se pasa al juego: agua, niebla, luz y rocas."
-  },
-  {
-   "que": "Iria de verdad",
-   "detalle": "Terminada con sus telas y sus 27 animaciones, a falta de un retoque en la espalda. Lo siguiente es meterla en el juego."
-  },
-  {
-   "que": "Caras para las figuras",
-   "detalle": "Manuela ya tiene cara, cuatro posturas y la sal blanca. Carme, la madre de Iria, está hecha y se está animando."
-  },
-  {
-   "que": "El motor de las misiones",
-   "detalle": "Diálogos, elecciones, guardado y menú pasan sus pruebas en Unreal. Los personajes ya reciben gestos según lo que se dice; falta verlos moverse."
+   "que": "Mando",
+   "detalle": "En las pruebas, la misión se juega entera también con mando. Corregido un botón que se colaba en la partida al salir al menú; falta pasarlo a la copia."
   }
  ],
  "tuyo": [],
@@ -451,28 +439,34 @@ window.PROGRESO = {
  ],
  "capturas": [
   {
-   "archivo": "cala_farol.jpg",
-   "titulo": "Farol en alto",
-   "texto": "La luz abre un círculo en la niebla. Mientras la alumbres, no se mueve. Iria es todavía un muñeco provisional.",
-   "alt": "De noche, Iria de espaldas alza un farol; al otro lado de una poza, una mujer de sal sentada cosiendo se refleja en el agua, entre rocas, algas y un campanario con luz al fondo"
+   "archivo": "juego_cala.jpg",
+   "titulo": "La cala, ahora",
+   "texto": "Captura del juego, con luna, agua, niebla e Iria con su modelo nuevo.",
+   "alt": "De noche, Iria de espaldas con un farol bajo ante una mujer medio cubierta de sal sentada en una roca; detrás, un reguero de agua brilla bajo la luna"
+  },
+  {
+   "archivo": "juego_manuela.jpg",
+   "titulo": "Manuela, dentro del juego",
+   "texto": "Captura del juego, de cerca. Tiene los ojos cerrados y no ha dejado de coser.",
+   "alt": "Primer plano de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; levanta una mano como si cosiera"
+  },
+  {
+   "archivo": "juego_calle.jpg",
+   "titulo": "La calle de Iria",
+   "texto": "Captura del juego. Por aquí se sale de casa para bajar al puerto.",
+   "alt": "De noche, Iria con un farol baja por una calle estrecha de piedra con ropa tendida y una ventana encendida"
+  },
+  {
+   "archivo": "juego_carme.jpg",
+   "titulo": "Carme",
+   "texto": "Captura del juego. La madre de Iria cose junto a la lumbre. La cocina se está vistiendo: todavía faltan los muebles.",
+   "alt": "Una mujer mayor de pelo blanco recogido cose sentada en una silla baja, iluminada por la lumbre"
   },
   {
    "archivo": "cala_nombres.jpg",
    "titulo": "¿Quién fue?",
    "texto": "Has juntado las pistas. Ahora hay que decir un nombre, y acertar.",
    "alt": "Iria con el farol ante una mujer de sal que cose junto a una maleta abierta; a la derecha, una lista de seis nombres con su oficio, edad y destino"
-  },
-  {
-   "archivo": "cala_dos.jpg",
-   "titulo": "Una a cada lado",
-   "texto": "No puedes alumbrar a las dos.",
-   "alt": "Iria con el farol bajo ante dos figuras de sal, una sentada y otra de pie con una maleta, entre algas, redes y restos; al fondo, las luces de un pueblo en la niebla"
-  },
-  {
-   "archivo": "cala_suelo.jpg",
-   "titulo": "La rampa del puerto",
-   "texto": "Por aquí se baja al fondo cuando el mar se retira.",
-   "alt": "Iria de espaldas en una rampa de losas con cabos y redes; delante, dos muros bajos y el fondo del mar entre la niebla"
   },
   {
    "archivo": "cala_mando.jpg",
@@ -491,13 +485,13 @@ window.PROGRESO = {
   {
    "archivo": "iria.jpg",
    "titulo": "Iria",
-   "texto": "La que sustituye al muñeco: abrigo de cuero mojado, pañuelo rojo y farol. Es el modelo del juego, fotografiado en Blender; falta verla dentro de Unreal.",
+   "texto": "La que sustituye al muñeco: abrigo de cuero mojado, pañuelo rojo y farol. Fotografiada en Blender; ya está dentro del juego.",
    "alt": "De noche, una mujer con abrigo largo de cuero, pañuelo rojo y botas camina de espaldas por la arena mojada con un farol encendido en la mano; lleva una bolsa al costado"
   },
   {
    "archivo": "manuela.jpg",
    "titulo": "Manuela, de cerca",
-   "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Aún no se ha montado dentro del juego.",
+   "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Ya está dentro del juego.",
    "alt": "Dos primeros planos de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; en el segundo sostiene un hilo entre los dedos"
   },
   {
@@ -555,6 +549,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2026-12-31 11:07",
+   "titulo": "Iria y Carme, dentro del juego",
+   "texto": "La misión «No son rocas» ya está montada en su sitio de verdad y se completa en las pruebas. Hay cuatro capturas nuevas del juego. Falta vestir la cocina, la playa y los riscos antes de la segunda copia.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-30 22:49",
    "titulo": "La nueva Iria",
