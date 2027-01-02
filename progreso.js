@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2026-12-31 11:07",
+ "actualizado": "2027-01-02 11:09",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -361,7 +361,7 @@ window.PROGRESO = {
    "nombre": "Sonidos de la cala y de la primera misión",
    "total": 50,
    "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
-   "hechas": 50
+   "hechas": 55
   },
   {
    "nombre": "Bocetos en 3D",
@@ -373,11 +373,11 @@ window.PROGRESO = {
  "marcha": [
   {
    "que": "La segunda copia: una misión entera",
-   "detalle": "«No son rocas» ya se juega de principio a fin en las pruebas, en su sitio de verdad. No se entrega hasta que esté vestida y medida."
+   "detalle": "«No son rocas» está montada entera en Unreal: cocina, calle, muelle, playa, riscos y caseta. No se entrega hasta que pase las pruebas y estén medidos sus fotogramas por segundo."
   },
   {
    "que": "Vestir la misión",
-   "detalle": "La calle y Carme están dentro. La playa está lista para montarse. En marcha: la cocina, los riscos, la luz y los cercos de sal."
+   "detalle": "La playa, la calle y la cocina ya tienen el aspecto que buscamos. Se están rehaciendo lo alto del acantilado, la caseta por fuera y la llegada a la playa, que se ve vacía."
   },
   {
    "que": "Que vaya fluido",
@@ -439,28 +439,40 @@ window.PROGRESO = {
  ],
  "capturas": [
   {
-   "archivo": "juego_cala.jpg",
-   "titulo": "La cala, ahora",
-   "texto": "Captura del juego, con luna, agua, niebla e Iria con su modelo nuevo.",
-   "alt": "De noche, Iria de espaldas con un farol bajo ante una mujer medio cubierta de sal sentada en una roca; detrás, un reguero de agua brilla bajo la luna"
+   "archivo": "juego_playa.jpg",
+   "titulo": "La playa, cuando el mar se ha ido",
+   "texto": "Captura del juego. La luna se refleja en los charcos y lo que queda de los barcos asoma en la arena.",
+   "alt": "De noche, Iria de espaldas con un farol cruza una playa de arena ondulada; la luna brilla en un charco y hay maderos clavados y un acantilado al fondo"
+  },
+  {
+   "archivo": "juego_cercos.jpg",
+   "titulo": "Los cercos de sal",
+   "texto": "Captura del juego. El rastro de algo que se ha movido en la oscuridad.",
+   "alt": "De noche, Iria con un farol ante una hilera de círculos blancos de sal que se alejan por la arena mojada hacia la niebla"
+  },
+  {
+   "archivo": "juego_cocina.jpg",
+   "titulo": "La cocina de Iria",
+   "texto": "Captura del juego. Aquí empieza la misión, con la lumbre encendida y Carme cosiendo.",
+   "alt": "Iria de pie en una cocina de piedra antigua con la lumbre encendida detrás; al fondo, una mujer mayor cose en una silla baja"
+  },
+  {
+   "archivo": "juego_carme.jpg",
+   "titulo": "Carme",
+   "texto": "Captura del juego. La madre de Iria no levanta la vista de la aguja.",
+   "alt": "Una mujer mayor de pelo gris recogido mira hacia abajo mientras cose, iluminada por la lumbre"
+  },
+  {
+   "archivo": "juego_calle.jpg",
+   "titulo": "La calle de Iria",
+   "texto": "Captura del juego. Por aquí se baja de casa al puerto.",
+   "alt": "De noche, Iria con un farol baja por una calle estrecha de piedra; hay ropa tendida al fondo y una escalera a la derecha"
   },
   {
    "archivo": "juego_manuela.jpg",
    "titulo": "Manuela, dentro del juego",
    "texto": "Captura del juego, de cerca. Tiene los ojos cerrados y no ha dejado de coser.",
    "alt": "Primer plano de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; levanta una mano como si cosiera"
-  },
-  {
-   "archivo": "juego_calle.jpg",
-   "titulo": "La calle de Iria",
-   "texto": "Captura del juego. Por aquí se sale de casa para bajar al puerto.",
-   "alt": "De noche, Iria con un farol baja por una calle estrecha de piedra con ropa tendida y una ventana encendida"
-  },
-  {
-   "archivo": "juego_carme.jpg",
-   "titulo": "Carme",
-   "texto": "Captura del juego. La madre de Iria cose junto a la lumbre. La cocina se está vistiendo: todavía faltan los muebles.",
-   "alt": "Una mujer mayor de pelo blanco recogido cose sentada en una silla baja, iluminada por la lumbre"
   },
   {
    "archivo": "cala_nombres.jpg",
@@ -549,6 +561,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2027-01-02 11:09",
+   "titulo": "«No son rocas», montada en Unreal",
+   "texto": "La primera misión ya está entera dentro del juego: cocina, calle, muelle, playa, riscos y caseta. Hay cinco capturas nuevas. Falta rehacer lo alto del acantilado y la caseta por fuera, repetir las pruebas y medir los fotogramas por segundo antes de la segunda copia.",
+   "total": 12.1
+  },
   {
    "cuando": "2026-12-31 11:07",
    "titulo": "Iria y Carme, dentro del juego",
