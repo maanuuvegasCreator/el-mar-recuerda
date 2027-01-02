@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="El mar recuerda: cómo va">
+<meta property="og:image" content="https://maanuuvegascreator.github.io/el-mar-recuerda/web/laminas/p0.jpg">
+<title>El mar recuerda: cómo va</title>
+<meta name="description" content="Cuánto hay hecho del juego El mar recuerda, en qué se trabaja ahora, capturas, sonidos y todos los avances con su fecha.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306080c'/%3E%3Cpath d='M16 4c1 5 6 7 6 12.5a6 6 0 0 1-12 0C10 12 14 10 16 4z' fill='%23ffab57'/%3E%3Cpath d='M4 26c3-2 5-2 8 0s5 2 8 0 5-2 8 0' fill='none' stroke='%239fb4cc' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="web/estilo.css">
+</head>
+<body class="avance">
+<a class="saltar" href="#ahora">Saltar al contenido</a>
+<header class="barra" id="barra">
+<a class="marca" href="./">El mar recuerda</a>
+<nav aria-label="Páginas"><a href="./">El juego</a><a href="avance.html" aria-current="page">Cómo va <b data-total></b></a></nav>
+<button id="sonido" type="button" aria-pressed="false"><span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Sonido</button>
+</header>
+
+<main id="arriba">
+<section class="nivel" id="nivel">
+<img class="cielo" src="web/img/web_rocas.jpg" alt=""><div class="debajo"><img src="web/img/mundo_fraga.jpg" alt=""></div>
+<svg class="linea-agua" aria-hidden="true" preserveAspectRatio="none"><path fill="none" stroke="#e8e4da" stroke-width="2"/><path fill="none" stroke="#8fd0c8" stroke-width="10" opacity=".25"/></svg>
+<div class="regla" aria-hidden="true"></div>
+<div class="cuanto"><h1>Cómo va el juego</h1><p class="cifra"><span id="tot">…</span><small>%</small></p><p id="left">Leyendo los datos del proyecto…</p></div>
+</section>
+
+<div id="m" hidden>
+<section class="lleno" id="ahora"><div class="dos">
+<div><h2>En esto se trabaja ahora</h2></div><ul class="now" id="now"></ul>
+</div>
+<div class="you" hidden><h3>Lo que te toca a ti</h3><ul id="you"></ul></div>
+</section>
+
+<section class="lleno puerta"><div class="dos">
+<div><h2 id="gate"></h2><p id="gatep"></p><p class="cifra media" id="gaten"></p></div><ul class="chk" id="chk"></ul>
+</div></section>
+
+<section class="tira"><div class="cab"><h2>Dentro del juego, hoy</h2><p>Capturas sin retocar de la primera misión.</p></div><div class="carrete" id="cap" tabindex="0" role="region" aria-label="Capturas del juego"></div></section>
+
+<section class="tira"><div class="cab"><h2>A esto se tiene que parecer</h2><p>Imágenes hechas en Blender. Marcan el aspecto que hay que alcanzar dentro de Unreal.</p></div><div class="carrete" id="met" tabindex="0" role="region" aria-label="Imágenes de referencia"></div></section>
+
+<section class="lleno"><div class="cabeza"><h2>Pieza a pieza</h2><p>Cada raya es una pieza del juego. Las encendidas están terminadas y comprobadas.</p></div><div class="pz" id="pz"></div></section>
+
+<section class="lleno fases"><div class="cabeza"><h2>Las ocho fases</h2><p>El ancho de cada una es lo que pesa en el total. Lo cálido es lo que está hecho.</p></div>
+<div class="franja" id="franja" aria-hidden="true"></div><ol class="ph" id="ph"></ol></section>
+
+<section class="lleno"><div class="cabeza"><h2>Lo que se va oyendo</h2><p>Sonidos provisionales, hechos por ordenador. Mejor con cascos. Aquí suenan más alto que en el juego.</p></div><ul class="oir" id="oir"></ul></section>
+
+<section class="lleno"><div class="dos"><div><h2>Cada avance</h2><p class="credito" style="margin-top:22px">Las piezas se cuentan en los archivos del proyecto. Un punto solo suma cuando está hecho y comprobado; lo que está a medias cuenta cero. El peso de cada fase es una estimación, y se corregirá al acabar la fase 3, cuando se sepa lo que cuesta de verdad una hora de juego.</p></div>
+<div><ol class="log" id="log"></ol><button class="boton" id="mas" type="button" hidden></button></div></div></section>
+</div>
+</main>
+<footer class="pie"><p>El título es provisional. Juego y página hechos con agentes de inteligencia artificial.</p><a href="./">De qué va el juego</a></footer>
+<dialog class="visor" id="visor" aria-label="Imagen ampliada"><button type="button" aria-label="Cerrar">Cerrar</button><img alt=""><p></p></dialog>
+<script src="web/comun.js"></script>
+<script src="web/sonido/ondas.js"></script>
+<script src="web/avance.js"></script>
+</body>
+</html>

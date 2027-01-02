@@ -3,135 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<title>El mar recuerda: avance</title>
-<meta name="claude:search" content="Página de seguimiento del desarrollo de un videojuego de terror. Muestra el porcentaje hecho y lo que queda del juego entero, las ocho fases con su puerta, piezas contadas una a una, en qué se trabaja ahora, imágenes y sonidos del juego y la lista de avances con fecha y hora. También se puede buscar como panel de progreso, hoja de ruta o diario de desarrollo.">
+<meta property="og:title" content="El mar recuerda: un juego de terror en la costa gallega">
+<meta property="og:image" content="https://maanuuvegascreator.github.io/el-mar-recuerda/web/laminas/p0.jpg">
+<title>El mar recuerda: un juego de terror en la costa gallega</title>
+<meta name="description" content="Cada noche el mar se retira y tú bajas a pie, con un farol, al fondo que deja al descubierto. Las figuras de sal solo se mueven cuando no las alumbras.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Almendra:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{--mist:#cbd7d3;--ink:#0c2529;--deep:#0b2327;--mid:#15434a;--pale:#e4ebe8;--red:#d9502b;--lamp:#ffb48a}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--deep);color:var(--pale);font:17px/1.5 "Alegreya Sans",Calibri,sans-serif;overflow-x:clip;color-scheme:dark}
-h1,h2,h3{font-family:Almendra,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:23px}
-p{margin:0;max-width:66ch}
-ul,ol{list-style:none;margin:0;padding:0}
-.n{font-weight:700;line-height:1.05;font-variant-numeric:lining-nums tabular-nums}
-.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-.light{background:var(--mist);color:var(--ink)}.mid{background:var(--mid)}
-.bar{display:block;height:12px;background:#ffffff26;border-radius:2px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--lamp);min-width:2px}
-.light .bar{background:#0c25292b}.light .bar i{background:var(--red)}
-.bar i[data-z]{min-width:0}
-.top{position:relative;min-height:min(78vh,720px);display:flex;padding:clamp(22px,3.4vw,44px) max(5vw,16px);background:#0a1518}
-.top>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 78%}
-.top::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071316e6,#07131680 30%,#07131600 54%),linear-gradient(0deg,#071316b3,#07131600 30%)}
-.top .in{position:relative;z-index:1;width:100%;margin-block:0;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
-.big{font-size:clamp(84px,13vw,152px);line-height:.9;letter-spacing:-.02em;color:var(--lamp);margin-top:18px}
-.big small{font-size:.5em}
-.top p{font-size:19px;max-width:30ch;margin-top:12px}.top p b{display:block;font-size:28px;line-height:1.2;margin-bottom:6px}
-.gate{max-width:min(420px,100%)}
-.gate div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
-.gate .n{font-size:34px;color:var(--lamp)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 64px;align-items:start}
-.two h2{margin-bottom:20px}
-.chk li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:12px;padding:10px 0;border-top:1px solid #ffffff2e;align-items:baseline}
-.chk svg{width:20px;height:20px;align-self:center}
-.chk span{font-size:15px;opacity:.85}
-.now li{padding:12px 0;border-top:1px solid #ffffff2e}
-.now b{font-size:19px}
-.you{grid-column:1/-1;padding:20px 22px;background:var(--deep);border-radius:3px}
-.you ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 36px;margin-top:12px}
-.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px;margin-top:26px}
-.gal figure{margin:0;grid-column:span 3}.gal figure:nth-child(3n+1){grid-column:1/-1}
-.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#071a1e;border-radius:3px}
-.gal figcaption{margin-top:10px}.gal b{font:700 22px/1.2 Almendra,Georgia,serif;display:block}
-.oir{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px 36px;margin-top:26px}
-.oir b{font-size:19px;display:block}.oir audio{display:block;width:100%;height:44px;margin-top:10px}
-.pz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 56px;margin-top:28px}
-.pz div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-bottom:6px}
-.pz b{font-size:19px;line-height:1.25}.pz .n{font-size:28px;white-space:nowrap;flex:none}
-.pz p{font-size:16px;margin-top:6px}
-.ph{margin-top:26px}
-.ph>li{display:grid;grid-template-columns:120px minmax(0,300px) minmax(0,1fr);gap:8px 36px;padding:24px 0;border-top:1px solid #3a6167}
-.ph .n{font-size:40px}.ph .z{opacity:.65}
-.ph .bar{grid-column:2/-1;height:8px}
-.ph em{font-style:normal;color:var(--lamp)}
-.ph dl{margin:0;display:grid;gap:8px}.ph dl div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px}
-.ph dt{font-weight:700}.ph dd{margin:0}
-.log{margin-top:26px}
-.log li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:4px 28px;padding:16px 0;border-top:1px solid #0c25294d}
-.log time{font-weight:700}.log b{font-size:20px;line-height:1.25;display:block}.log .n{font-size:24px;color:#a5330f}
-.fine{font-size:16px;margin-top:26px}
-.band a{color:inherit;text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-@media(max-width:820px){.two,.pz{grid-template-columns:minmax(0,1fr)}.ph>li{grid-template-columns:minmax(0,1fr)}.ph .bar{grid-column:1;order:-1}}
-@media(max-width:600px){.gal figure{grid-column:1/-1}.log li{grid-template-columns:minmax(0,1fr)}.top>img{object-position:44% 60%}.top::after{background:linear-gradient(180deg,#071316e6,#071316a6 36%,#07131600 56%),linear-gradient(0deg,#071316b3,#07131600 30%)}}
-</style>
+<meta name="theme-color" content="#06080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306080c'/%3E%3Cpath d='M16 4c1 5 6 7 6 12.5a6 6 0 0 1-12 0C10 12 14 10 16 4z' fill='%23ffab57'/%3E%3Cpath d='M4 26c3-2 5-2 8 0s5 2 8 0 5-2 8 0' fill='none' stroke='%239fb4cc' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="web/estilo.css">
 </head>
 <body>
-<header class="top"><img src="img/poza.jpg" alt=""><div class="in">
-<div><h1>El mar recuerda: cómo va</h1><div class="n big" id="tot"></div><p id="left">Leyendo los datos del proyecto…</p></div>
-<div class="gate" id="gate"></div>
-</div></header>
-<main id="m" hidden>
-<section class="band mid"><div class="in two">
-<div><h2>Para poder jugar la primera cala</h2><ul class="chk" id="chk"></ul></div>
-<div><h2>En esto se trabaja ahora</h2><ul class="now" id="now"></ul></div>
-<div class="you"><h3>Lo que te toca a ti</h3><ul id="you"></ul></div>
+<a class="saltar" href="#noche">Saltar la escena</a>
+<header class="barra" id="barra">
+<a class="marca" href="#arriba">El mar recuerda</a>
+<nav aria-label="Páginas"><a href="./" aria-current="page">El juego</a><a href="avance.html">Cómo va <b data-total></b></a></nav>
+<button id="sonido" type="button" aria-pressed="false"><span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Sonido</button>
+</header>
+<div class="regleta" aria-hidden="true"><i></i></div>
+
+<main id="arriba">
+<section class="poza" id="poza" aria-label="De qué va">
+<div class="fijo"><img class="respaldo" src="web/laminas/p0.jpg" alt="De noche, una mujer medio cubierta de sal cose sentada junto a una poza. Un farol encendido en la orilla se refleja en el agua; al fondo, restos de un barco y una casa con una ventana encendida."><canvas id="mar" aria-hidden="true"></canvas><canvas id="granos" aria-hidden="true"></canvas>
+<p class="credito">Escena hecha en Blender con los modelos del juego. No es una captura.</p></div>
+
+<div class="paso portada" data-etapa="0"><div>
+<h1><!--rotulo--><svg class="rotulo" viewBox="-60 -40 6120 2743" role="img" aria-label="El mar recuerda"><path style="--i:0" transform="translate(0 0) scale(1.361)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM95 118L114 118L134 118L153 118L172 118L192 118L211 118L231 118L250 118L269 118L289 118L308 118L328 118L347 118L366 118L386 118L405 118L424 119L444 122L463 127L482 134L502 143L521 155L541 168L560 184Q542 59 560 -66L541 -50L521 -37L502 -25L482 -16L463 -9L444 -4L424 -1L405 -0L386 0L366 0L347 0L328 0L308 0L289 0L269 0L250 0L231 0L211 0L192 0L172 0L153 0L134 -0L114 0L95 0Q103 59 95 118ZM95 549L111 547L126 545L142 543L158 542L173 541L189 541L204 540L220 540L236 540L251 540L267 540L282 540L298 540L314 540L329 540L345 540L361 541L376 544L392 548L407 554L423 562L439 572L454 584L470 598Q455 490 470 382L454 396L439 408L423 418L407 426L392 432L376 436L361 439L345 440L329 440L314 440L298 440L282 440L267 440L251 440L236 440L220 440L204 440L189 439L173 439L158 438L142 437L126 435L111 433L95 431Q103 490 95 549ZM95 1000L115 1000L135 1000L156 1000L176 1000L196 1000L216 1000L236 1000L257 1000L277 1000L297 1000L317 1000L338 1000L358 1000L378 1000L398 1000L418 1000L439 1001L459 1004L479 1010L499 1017L519 1027L540 1039L560 1054L580 1071Q562 941 580 811L560 828L540 843L519 855L499 865L479 872L459 878L439 881L418 882L398 882L378 882L358 882L338 882L317 882L297 882L277 882L257 882L236 882L216 882L196 882L176 882L156 882L135 882L115 882L95 882Q103 941 95 1000Z"/><path style="--i:1" transform="translate(931 0) scale(1.361)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM95 1000L114 1000L134 1000L153 1000L172 1000L192 1000L211 1000L231 1000L250 1000L269 1000L289 1000L308 1000L328 1000L347 1000L366 1000L386 1000L405 1000L424 1001L444 1005L463 1010L482 1018L502 1028L521 1041L541 1056L560 1074Q541 941 560 808L541 826L521 841L502 854L482 864L463 872L444 877L424 881L405 882L386 882L366 882L347 882L328 882L308 882L289 882L269 882L250 882L231 882L211 882L192 882L172 882L153 882L134 882L114 882L95 882Q103 941 95 1000Z"/><path style="--i:2" transform="translate(2479 0) scale(1.361)" d="M73 -8L80 34L85 77L90 119L92 161L94 203L94 245L92 287L90 329L86 370L83 412L80 454L76 495L73 537L70 579L66 620L63 662L59 704L54 745L47 786L39 828L30 869L19 910L7 951L-7 992Q96 986 197 1008L190 966L185 923L180 881L178 839L176 797L176 755L178 713L180 671L184 630L187 588L190 546L194 505L197 463L200 421L204 380L207 338L211 296L216 255L223 214L231 172L240 131L251 90L263 49L277 8Q174 14 73 -8ZM663 8L677 49L689 90L700 131L709 172L717 214L724 255L729 296L733 338L736 380L740 421L743 463L746 505L750 546L753 588L756 630L760 671L762 713L764 755L764 797L762 839L760 881L755 923L750 966L743 1008Q844 986 947 992L933 951L921 910L910 869L901 828L893 786L886 745L881 704L877 662L874 620L870 579L867 537L864 495L860 454L857 412L854 370L850 329L848 287L846 245L846 203L848 161L850 119L855 77L860 34L867 -8Q766 14 663 8ZM98 64L116 86L133 110L149 133L164 157L179 182L193 206L207 231L220 257L233 282L246 307L258 333L271 358L284 384L296 409L309 435L322 460L334 485L347 511L358 537L370 563L381 589L392 616L402 642L412 669Q466 632 528 611L513 587L498 563L483 538L469 514L455 489L441 464L428 439L415 413L402 388L389 363L377 337L364 312L351 286L339 261L326 235L313 210L301 184L289 159L278 132L267 106L257 79L248 52L240 24L232 -4Q170 39 98 64ZM708 -4L700 24L692 52L683 79L673 106L662 132L651 159L639 184L627 210L614 235L601 261L589 286L576 312L563 337L551 363L538 388L525 413L512 439L499 464L485 489L471 514L457 538L442 563L427 587L412 611Q474 632 528 669L538 642L548 616L559 589L570 563L582 537L593 511L606 485L618 460L631 435L644 409L656 384L669 358L682 333L694 307L707 282L720 257L733 231L747 206L761 182L776 157L791 133L807 110L824 86L842 64Q770 39 708 -4Z"/><path style="--i:3" transform="translate(3872 0) scale(1.361)" d="M363 21L350 61L337 101L323 141L310 181L296 221L283 261L269 301L256 341L242 381L229 421L215 461L202 501L188 541L175 581L161 621L147 661L133 701L118 740L101 779L82 817L62 855L41 892L18 929L-7 966Q100 986 197 1034L199 991L203 948L209 905L216 863L225 821L235 780L246 739L259 699L273 659L286 619L300 579L313 539L327 499L340 459L354 419L368 379L381 339L395 299L408 259L422 219L436 179L449 139L463 99L477 59Q417 48 363 21ZM343 59L357 99L371 139L384 179L398 219L412 259L425 299L439 339L452 379L466 419L480 459L493 499L507 539L520 579L534 619L547 659L561 699L574 739L585 780L595 821L604 863L611 905L617 948L621 991L623 1034Q720 986 827 966L802 929L779 892L758 855L738 817L719 779L702 740L687 701L673 661L659 621L645 581L632 541L618 501L605 461L591 421L578 381L564 341L551 301L537 261L524 221L510 181L497 141L483 101L470 61L457 21Q403 48 343 59ZM250 122L263 114L277 107L290 102L303 97L317 94L330 91L343 90L357 89L370 89L383 89L397 89L410 89L423 89L437 89L450 89L463 89L477 90L490 91L503 94L517 97L530 102L543 107L557 114L570 122Q560 47 570 -28L557 -20L543 -13L530 -7L517 -3L503 1L490 3L477 5L463 5L450 5L437 5L423 5L410 5L397 5L383 5L370 5L357 5L343 5L330 3L317 1L303 -3L290 -7L277 -13L263 -20L250 -28Q260 47 250 122ZM200 593L208 599L216 604L224 609L232 614L240 620L248 625L256 631L264 637L271 643L279 649L287 654L295 660L302 666L310 672L318 678L325 684L333 690L340 696L348 702L355 709L362 716L368 723L375 731L381 738Q405 696 439 662L430 658L421 654L412 649L404 644L395 639L387 634L379 629L371 623L364 617L356 611L348 606L340 600L333 594L325 588L317 582L310 576L302 570L294 565L287 558L279 552L272 546L265 540L257 533L250 527Q230 564 200 593ZM570 527L563 533L555 540L548 546L541 552L533 558L526 565L518 570L510 576L503 582L495 588L487 594L480 600L472 606L464 611L456 617L449 623L441 629L433 634L425 639L416 644L408 649L399 654L390 658L381 662Q415 696 439 738L445 731L452 723L458 716L465 709L472 702L480 696L487 690L495 684L502 678L510 672L518 666L525 660L533 654L541 649L549 643L556 637L564 631L572 625L580 620L588 614L596 609L604 604L612 599L620 593Q590 564 570 527Z"/><path style="--i:4" transform="translate(5102 0) scale(1.361)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM109 109L128 108L147 107L165 107L183 108L201 109L218 110L235 112L253 115L269 119L286 123L302 128L318 134L333 140L348 147L362 154L375 162L387 171L398 181L407 190L416 200L423 211L429 221L434 232L437 244L440 255L441 268L442 282L442 298L441 312L440 325L437 336L434 348L429 359L423 369L416 380L407 390L398 400L387 409L375 418L362 426L348 434L333 441L318 447L302 453L286 458L270 462L253 466L236 469L218 471L201 473L183 475L165 475L147 476L128 476L109 475Q118 530 111 585L130 584L149 583L170 582L190 581L210 579L230 578L251 575L271 572L292 569L313 565L333 560L354 555L375 548L395 541L416 532L436 522L457 511L476 497L495 482L513 464L530 445L544 423L557 400L566 375L572 350L576 325L578 301L578 279L576 255L572 230L566 205L557 180L544 157L530 135L513 116L495 98L476 83L457 69L436 58L416 48L395 39L375 31L354 25L333 19L313 14L292 10L272 6L251 3L230 1L210 -1L190 -3L170 -5L150 -6L130 -8L111 -9Q118 50 109 109ZM250 553L263 572L276 592L289 612L302 632L315 652L328 672L341 692L354 712L367 732L380 752L393 772L405 792L418 812L431 832L444 852L457 872L469 892L480 914L490 936L498 959L505 983L510 1008L513 1034L515 1061Q601 987 705 939L681 926L659 912L638 897L619 881L601 864L585 846L570 828L556 808L543 788L530 768L517 748L505 728L492 708L479 688L466 668L453 648L440 628L427 608L414 588L401 568L389 548L376 528L363 508L350 487Q305 527 250 553Z"/><path style="--i:5" transform="translate(0 1691) scale(0.972)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM109 109L128 108L147 107L165 107L183 108L201 109L218 110L235 112L253 115L269 119L286 123L302 128L318 134L333 140L348 147L362 154L375 162L387 171L398 181L407 190L416 200L423 211L429 221L434 232L437 244L440 255L441 268L442 282L442 298L441 312L440 325L437 336L434 348L429 359L423 369L416 380L407 390L398 400L387 409L375 418L362 426L348 434L333 441L318 447L302 453L286 458L270 462L253 466L236 469L218 471L201 473L183 475L165 475L147 476L128 476L109 475Q118 530 111 585L130 584L149 583L170 582L190 581L210 579L230 578L251 575L271 572L292 569L313 565L333 560L354 555L375 548L395 541L416 532L436 522L457 511L476 497L495 482L513 464L530 445L544 423L557 400L566 375L572 350L576 325L578 301L578 279L576 255L572 230L566 205L557 180L544 157L530 135L513 116L495 98L476 83L457 69L436 58L416 48L395 39L375 31L354 25L333 19L313 14L292 10L272 6L251 3L230 1L210 -1L190 -3L170 -5L150 -6L130 -8L111 -9Q118 50 109 109ZM250 553L263 572L276 592L289 612L302 632L315 652L328 672L341 692L354 712L367 732L380 752L393 772L405 792L418 812L431 832L444 852L457 872L469 892L480 914L490 936L498 959L505 983L510 1008L513 1034L515 1061Q601 987 705 939L681 926L659 912L638 897L619 881L601 864L585 846L570 828L556 808L543 788L530 768L517 748L505 728L492 708L479 688L466 668L453 648L440 628L427 608L414 588L401 568L389 548L376 528L363 508L350 487Q305 527 250 553Z"/><path style="--i:6" transform="translate(723 1691) scale(0.972)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM95 118L114 118L134 118L153 118L172 118L192 118L211 118L231 118L250 118L269 118L289 118L308 118L328 118L347 118L366 118L386 118L405 118L424 119L444 122L463 127L482 134L502 143L521 155L541 168L560 184Q542 59 560 -66L541 -50L521 -37L502 -25L482 -16L463 -9L444 -4L424 -1L405 -0L386 0L366 0L347 0L328 0L308 0L289 0L269 0L250 0L231 0L211 0L192 0L172 0L153 0L134 -0L114 0L95 0Q103 59 95 118ZM95 549L111 547L126 545L142 543L158 542L173 541L189 541L204 540L220 540L236 540L251 540L267 540L282 540L298 540L314 540L329 540L345 540L361 541L376 544L392 548L407 554L423 562L439 572L454 584L470 598Q455 490 470 382L454 396L439 408L423 418L407 426L392 432L376 436L361 439L345 440L329 440L314 440L298 440L282 440L267 440L251 440L236 440L220 440L204 440L189 439L173 439L158 438L142 437L126 435L111 433L95 431Q103 490 95 549ZM95 1000L115 1000L135 1000L156 1000L176 1000L196 1000L216 1000L236 1000L257 1000L277 1000L297 1000L317 1000L338 1000L358 1000L378 1000L398 1000L418 1000L439 1001L459 1004L479 1010L499 1017L519 1027L540 1039L560 1054L580 1071Q562 941 580 811L560 828L540 843L519 855L499 865L479 872L459 878L439 881L418 882L398 882L378 882L358 882L338 882L317 882L297 882L277 882L257 882L236 882L216 882L196 882L176 882L156 882L135 882L115 882L95 882Q103 941 95 1000Z"/><path style="--i:7" transform="translate(1388 1691) scale(0.972)" d="M801 67L767 44L726 21L683 3L640 -11L596 -20L554 -24L512 -25L473 -23L435 -20L396 -15L356 -7L316 4L277 20L240 39L206 62L174 89L145 119L119 151L97 185L79 221L63 257L51 295L41 332L35 370L30 408L27 445L26 482L26 518L27 555L30 592L35 630L41 668L51 705L63 743L79 779L97 815L119 849L145 881L174 911L206 938L240 961L277 980L316 996L356 1007L396 1015L435 1020L473 1023L512 1025L554 1024L596 1020L640 1011L683 997L726 979L767 956L801 933Q707 859 638 763L623 788L609 807L592 824L573 838L551 851L527 860L500 867L470 872L439 875L410 876L382 874L355 869L329 861L304 849L282 835L261 818L242 798L225 776L211 751L199 725L189 698L181 670L175 640L170 611L167 580L165 548L164 516L164 484L165 452L167 420L170 389L175 360L181 330L189 302L199 275L211 249L225 224L242 202L261 182L282 165L304 151L329 139L355 131L382 126L410 124L439 125L470 128L500 133L527 140L551 149L573 162L592 176L609 193L623 212L638 237Q707 141 801 67Z"/><path style="--i:8" transform="translate(2194 1691) scale(0.972)" d="M8 0L10 20L13 41L15 61L18 81L20 102L23 122L25 142L27 163L29 183L31 203L33 224L35 244L36 264L38 285L40 305L41 325L43 346L44 366L45 386L46 407L48 427L49 447L50 468L51 488L51 508L52 529L53 549L53 569L54 590L55 610L55 631L55 651L56 673L57 695L59 717L62 740L67 763L72 786L80 809L89 832L100 854L113 875L128 896L145 915L164 932L185 947L207 961L230 971L253 980L277 986L301 991L324 994L347 995L369 996L391 996L413 995L436 994L459 991L483 986L507 980L530 971L553 961L575 947L596 932L615 915L632 896L647 875L660 854L671 832L680 809L688 786L693 763L698 740L701 717L703 695L704 673L705 651L705 631L705 610L706 590L707 569L707 549L708 529L709 508L709 488L710 468L711 447L712 427L714 407L715 386L716 366L717 346L719 325L720 305L722 285L724 264L725 244L727 224L729 203L731 183L733 163L735 142L737 122L740 102L742 81L745 61L747 41L750 20L752 0Q650 14 548 0L550 20L553 41L555 61L558 81L560 102L563 122L565 142L567 163L569 183L571 203L573 224L575 244L576 264L578 285L580 305L581 325L583 346L584 366L585 386L586 407L588 427L589 447L590 468L591 488L591 508L592 529L593 549L593 569L594 590L595 610L595 630L595 650L595 669L594 688L593 706L591 723L588 740L584 757L579 773L573 788L566 802L558 815L549 827L539 839L528 849L516 857L503 865L489 872L474 877L459 881L442 884L426 886L408 887L389 888L371 888L352 887L334 886L318 884L301 881L286 877L271 872L257 865L244 857L232 849L221 839L211 827L202 815L194 802L187 788L181 773L176 757L172 740L169 723L167 706L166 688L165 669L165 650L165 630L165 610L166 590L167 569L167 549L168 529L169 508L169 488L170 468L171 447L172 427L174 407L175 386L176 366L177 346L179 325L180 305L182 285L184 264L185 244L187 224L189 203L191 183L193 163L195 142L197 122L200 102L202 81L205 61L207 41L210 20L212 0Q110 14 8 0Z"/><path style="--i:9" transform="translate(3014 1691) scale(0.972)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM95 118L114 118L134 118L153 118L172 118L192 118L211 118L231 118L250 118L269 118L289 118L308 118L328 118L347 118L366 118L386 118L405 118L424 119L444 122L463 127L482 134L502 143L521 155L541 168L560 184Q542 59 560 -66L541 -50L521 -37L502 -25L482 -16L463 -9L444 -4L424 -1L405 -0L386 0L366 0L347 0L328 0L308 0L289 0L269 0L250 0L231 0L211 0L192 0L172 0L153 0L134 -0L114 0L95 0Q103 59 95 118ZM95 549L111 547L126 545L142 543L158 542L173 541L189 541L204 540L220 540L236 540L251 540L267 540L282 540L298 540L314 540L329 540L345 540L361 541L376 544L392 548L407 554L423 562L439 572L454 584L470 598Q455 490 470 382L454 396L439 408L423 418L407 426L392 432L376 436L361 439L345 440L329 440L314 440L298 440L282 440L267 440L251 440L236 440L220 440L204 440L189 439L173 439L158 438L142 437L126 435L111 433L95 431Q103 490 95 549ZM95 1000L115 1000L135 1000L156 1000L176 1000L196 1000L216 1000L236 1000L257 1000L277 1000L297 1000L317 1000L338 1000L358 1000L378 1000L398 1000L418 1000L439 1001L459 1004L479 1010L499 1017L519 1027L540 1039L560 1054L580 1071Q562 941 580 811L560 828L540 843L519 855L499 865L479 872L459 878L439 881L418 882L398 882L378 882L358 882L338 882L317 882L297 882L277 882L257 882L236 882L216 882L196 882L176 882L156 882L135 882L115 882L95 882Q103 941 95 1000Z"/><path style="--i:10" transform="translate(3679 1691) scale(0.972)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM109 109L128 108L147 107L165 107L183 108L201 109L218 110L235 112L253 115L269 119L286 123L302 128L318 134L333 140L348 147L362 154L375 162L387 171L398 181L407 190L416 200L423 211L429 221L434 232L437 244L440 255L441 268L442 282L442 298L441 312L440 325L437 336L434 348L429 359L423 369L416 380L407 390L398 400L387 409L375 418L362 426L348 434L333 441L318 447L302 453L286 458L270 462L253 466L236 469L218 471L201 473L183 475L165 475L147 476L128 476L109 475Q118 530 111 585L130 584L149 583L170 582L190 581L210 579L230 578L251 575L271 572L292 569L313 565L333 560L354 555L375 548L395 541L416 532L436 522L457 511L476 497L495 482L513 464L530 445L544 423L557 400L566 375L572 350L576 325L578 301L578 279L576 255L572 230L566 205L557 180L544 157L530 135L513 116L495 98L476 83L457 69L436 58L416 48L395 39L375 31L354 25L333 19L313 14L292 10L272 6L251 3L230 1L210 -1L190 -3L170 -5L150 -6L130 -8L111 -9Q118 50 109 109ZM250 553L263 572L276 592L289 612L302 632L315 652L328 672L341 692L354 712L367 732L380 752L393 772L405 792L418 812L431 832L444 852L457 872L469 892L480 914L490 936L498 959L505 983L510 1008L513 1034L515 1061Q601 987 705 939L681 926L659 912L638 897L619 881L601 864L585 846L570 828L556 808L543 788L530 768L517 748L505 728L492 708L479 688L466 668L453 648L440 628L427 608L414 588L401 568L389 548L376 528L363 508L350 487Q305 527 250 553Z"/><path style="--i:11" transform="translate(4402 1691) scale(0.972)" d="M8 0L18 42L27 83L34 125L40 167L45 208L48 250L50 292L51 333L51 375L51 417L51 458L51 500L51 542L51 583L51 625L51 667L50 708L48 750L45 792L40 833L34 875L27 917L18 958L8 1000Q110 986 212 1000L202 958L193 917L186 875L180 833L175 792L172 750L170 708L169 667L169 625L169 583L169 542L169 500L169 458L169 417L169 375L169 333L170 292L172 250L175 208L180 167L186 125L193 83L202 42L212 0Q110 14 8 0ZM109 111L138 110L166 110L193 111L220 113L247 117L274 121L300 127L325 134L350 142L374 151L397 162L420 175L441 188L461 203L479 219L496 237L512 256L525 275L538 296L548 317L557 339L564 362L570 386L574 410L577 435L579 460L580 487L580 513L579 540L577 565L574 590L570 614L564 638L557 661L548 683L538 704L525 725L512 744L496 763L479 781L461 797L441 812L420 825L397 838L374 849L350 858L325 866L300 873L274 879L247 883L220 887L193 889L166 890L138 890L109 889Q118 948 111 1007L140 1006L171 1004L201 1002L232 999L263 995L294 990L325 983L356 975L387 966L417 955L447 943L477 929L506 912L534 894L560 873L586 851L609 826L631 800L650 772L668 742L682 710L694 678L704 646L711 613L716 580L719 548L720 516L720 484L719 452L716 420L711 387L704 354L694 322L682 290L668 258L650 228L631 200L609 174L586 149L560 127L534 106L506 88L477 71L447 57L417 45L387 34L356 25L325 17L294 10L263 5L232 1L201 -2L171 -4L140 -6L111 -7Q118 52 109 111Z"/><path style="--i:12" transform="translate(5203 1691) scale(0.972)" d="M363 21L350 61L337 101L323 141L310 181L296 221L283 261L269 301L256 341L242 381L229 421L215 461L202 501L188 541L175 581L161 621L147 661L133 701L118 740L101 779L82 817L62 855L41 892L18 929L-7 966Q100 986 197 1034L199 991L203 948L209 905L216 863L225 821L235 780L246 739L259 699L273 659L286 619L300 579L313 539L327 499L340 459L354 419L368 379L381 339L395 299L408 259L422 219L436 179L449 139L463 99L477 59Q417 48 363 21ZM343 59L357 99L371 139L384 179L398 219L412 259L425 299L439 339L452 379L466 419L480 459L493 499L507 539L520 579L534 619L547 659L561 699L574 739L585 780L595 821L604 863L611 905L617 948L621 991L623 1034Q720 986 827 966L802 929L779 892L758 855L738 817L719 779L702 740L687 701L673 661L659 621L645 581L632 541L618 501L605 461L591 421L578 381L564 341L551 301L537 261L524 221L510 181L497 141L483 101L470 61L457 21Q403 48 343 59ZM250 122L263 114L277 107L290 102L303 97L317 94L330 91L343 90L357 89L370 89L383 89L397 89L410 89L423 89L437 89L450 89L463 89L477 90L490 91L503 94L517 97L530 102L543 107L557 114L570 122Q560 47 570 -28L557 -20L543 -13L530 -7L517 -3L503 1L490 3L477 5L463 5L450 5L437 5L423 5L410 5L397 5L383 5L370 5L357 5L343 5L330 3L317 1L303 -3L290 -7L277 -13L263 -20L250 -28Q260 47 250 122ZM200 593L208 599L216 604L224 609L232 614L240 620L248 625L256 631L264 637L271 643L279 649L287 654L295 660L302 666L310 672L318 678L325 684L333 690L340 696L348 702L355 709L362 716L368 723L375 731L381 738Q405 696 439 662L430 658L421 654L412 649L404 644L395 639L387 634L379 629L371 623L364 617L356 611L348 606L340 600L333 594L325 588L317 582L310 576L302 570L294 565L287 558L279 552L272 546L265 540L257 533L250 527Q230 564 200 593ZM570 527L563 533L555 540L548 546L541 552L533 558L526 565L518 570L510 576L503 582L495 588L487 594L480 600L472 606L464 611L456 617L449 623L441 629L433 634L425 639L416 644L408 649L399 654L390 658L381 662Q415 696 439 738L445 731L452 723L458 716L465 709L472 702L480 696L487 690L495 684L502 678L510 672L518 666L525 660L533 654L541 649L549 643L556 637L564 631L572 625L580 620L588 614L596 609L604 604L612 599L620 593Q590 564 570 527Z"/></svg><!--/rotulo--></h1>
+<p>Un juego de terror en la costa gallega. Noviembre de 1966.</p>
+<div class="mandos"><button class="boton" id="farol" type="button">Apaga el farol</button><a href="#baja">De qué va</a></div>
+</div></div>
+
+<div class="paso" data-etapa="0" id="baja"><div>
+<h2>Cada noche el mar se retira.</h2>
+<p>Tú bajas a pie, con un farol, a lo que deja al descubierto: pozas, barcos rotos y figuras de sal.</p>
+</div></div>
+<div class="paso" data-etapa="1"><div>
+<h2>Mientras las alumbras, no se mueven.</h2>
+<p>Ni un dedo. Puedes mirarlas el tiempo que quieras, pero el aceite se acaba.</p>
+</div></div>
+<div class="paso" data-etapa="2"><div>
+<h2>A oscuras, andan.</h2>
+<p>No las ves moverse. Oyes crujir la sal, y cuando vuelves a alumbrar están más cerca.</p>
+</div></div>
+<div class="paso" data-etapa="3"><div>
+<h2>No se las puede matar.</h2>
+<p>Cada una fue alguien. Para que descanse tienes que averiguar quién era, acercarte y decir su nombre.</p>
+</div></div>
+<div class="paso nombrar" data-etapa="3" id="nombrar"><div>
+<h2>¿Quién fue?</h2>
+<p class="pide">Esto es lo que encuentras a su lado:</p>
+<ul class="pistas"><li>En el bolsillo, un dedal de plata muy gastado.</li><li>Un solo billete de tercera a Buenos Aires, sin acompañantes.</li><li>En la maleta, un vestido de novia a medio coser.</li></ul>
+<p class="pide">Mantén pulsado un nombre durante cuatro segundos.</p>
+<div style="margin-top:14px">
+<button class="nombre" type="button" data-no="Dolores no cosía. El dedal es de otra."><b>Dolores Leis</b><span>Criada. Viaja sola, a casa de una tía.</span></button>
+<button class="nombre" type="button" data-si><b>Manuela Rey</b><span>Costurera. Viaja sola, a casarse.</span></button>
+<button class="nombre" type="button" data-no="Rosa no viajaba sola: iba con sus dos hijos."><b>Rosa Casal</b><span>Modista. Viaja con sus dos hijos.</span></button>
+</div>
+<p class="dicho" role="status"></p>
+</div></div>
+</section>
+
+<section class="noche" id="noche" aria-label="La noche, en cuatro tiempos">
+<div class="fijo">
+<div class="capa"><img src="web/img/web_calle.jpg" alt="De noche, Iria baja con un farol por una calle estrecha de piedra con ropa tendida."></div>
+<div class="capa"><img src="web/img/web_cercos.jpg" alt="Iria con el farol ante una hilera de círculos de sal que se pierden en la niebla de la playa."></div>
+<div class="capa"><img src="web/img/web_playa.jpg" alt="La luna brilla sobre el agua que vuelve a cubrir la arena; a los lados, restos de barcos clavados."></div>
+<div class="capa"><img src="web/img/web_cocina.jpg" alt="Iria de pie en una cocina de piedra con la lumbre encendida; detrás, una mujer mayor cose en una silla baja."></div>
+<svg class="linea-agua" aria-hidden="true" preserveAspectRatio="none"><path fill="none" stroke="#e8e4da" stroke-width="2"/><path fill="none" stroke="#8fa0b0" stroke-width="9" opacity=".28"/></svg>
+<h2>La noche, en cuatro tiempos</h2>
+<ol class="tiempos">
+<li class="ve"><h3>Pleamar</h3><p>Estás en el pueblo. Hablas con los vecinos, atas cabos en el cuaderno y llenas el farol.</p></li>
+<li><h3>Bajamar</h3><p>Bajas al fondo a buscar de quién son las cosas que quedaron allí, con las figuras alrededor.</p></li>
+<li><h3>Repunte</h3><p>Suenan unas campanas y el agua vuelve. ¿Terminas lo que estabas haciendo, o corres?</p></li>
+<li><h3>Regreso</h3><p>En el pueblo falta alguien. O ha vuelto algo.</p></li>
+</ol>
+<div class="reloj" aria-hidden="true"><svg preserveAspectRatio="none"></svg></div>
+</div>
+</section>
+
+<section class="lleno" id="alza">
+<div class="cabeza"><h2>No puedes alumbrarlas a todas.</h2>
+<p>Bajo, el farol gasta poco y solo para a la que tienes encima. En alto llega lejos y vacía el depósito en unos 40 segundos.</p></div>
+<div class="orilla" id="orilla"><canvas aria-hidden="true"></canvas>
+<div class="deposito" aria-hidden="true" hidden><i></i><span>Aceite</span></div><p class="toques" hidden></p>
+<div class="aviso"><strong>Aguanta un minuto en la playa.</strong><span>Apunta con el ratón, el dedo o las flechas. Mantén pulsado, o la barra espaciadora, para alzar el farol.</span><button class="boton" type="button">Enciende el farol</button></div></div>
+<p class="credito" style="margin-top:14px;max-width:none">Un juego pequeño hecho para esta página, con las figuras y las reglas del de verdad.</p>
+</section>
+
+<section class="lleno" style="padding-top:0">
+<h2 style="max-width:17ch">Cuando te aprendes una regla, cambia.</h2>
+<ol class="tipos" id="tipos">
+<li><div class="bulto"><img src="web/img/fig_o1_noche.webp" alt=""><img class="alumbrada" src="web/img/fig_o1_fuego.webp" alt=""></div><h3>La que busca</h3><p>Quieta a la luz. A oscuras, anda.</p></li>
+<li><div class="bulto"><img src="web/img/fig_o0_noche.webp" alt=""><img class="alumbrada" src="web/img/fig_o0_fuego.webp" alt=""></div><h3>La que oye</h3><p>Es ciega, y la luz no la para. No hagas ruido.</p></li>
+<li><div class="bulto"><img src="web/img/fig_o3_noche.webp" alt=""><img class="alumbrada" src="web/img/fig_o3_fuego.webp" alt=""></div><h3>La que llama</h3><p>No se mueve. Te habla con una voz que conoces. No contestes.</p></li>
+<li><div class="bulto"><img src="web/img/fig_o4_noche.webp" alt=""><img class="alumbrada" src="web/img/fig_o4_fuego.webp" alt=""></div><h3>La que agarra</h3><p>Está debajo del agua de los charcos. Mira dónde pisas.</p></li>
+</ol>
+</section>
+
+<section class="olvido" id="olvido"><div>
+<h2>Lo que olvidas desaparece</h2>
+<p>Brétema es el único sitio seguro, y se va vaciando. Faltan <mark>vecinos</mark>, faltan <mark>tiendas</mark>, faltan <mark>las fotos de las paredes</mark>. Nadie lo comenta. Solo lo notas tú.</p>
 </div></section>
-<section class="band"><div class="in"><h2>El juego, ahora mismo</h2><p style="margin-top:12px">Capturas de verdad de la primera cala, el 30 de diciembre. El suelo y la roca ya son los buenos. Iria, las figuras y las cajas siguen siendo provisionales, y faltan los restos del barco.</p><div class="gal" id="cap"></div></div></section>
-<section class="band mid"><div class="in"><h2>A esto se tiene que parecer</h2><p style="margin-top:12px">Las primeras piezas con acabado realista, montadas en Blender. Todavía no están dentro del juego: ese es el paso siguiente.</p><div class="gal" id="met"></div></div></section>
-<section class="band"><div class="in"><h2>Bocetos: así no se verá el juego</h2><p style="margin-top:12px">Sirven para decidir la luz, la composición y el ambiente. Los muñecos y las casas son provisionales; el juego irá con materiales y personajes realistas.</p><div class="gal" id="gal"></div></div></section>
-<section class="band mid"><div class="in"><h2>Lo que se va oyendo</h2><p class="fine" style="margin-top:12px">Primeros sonidos de la cala, hechos por ordenador. Mejor con cascos. Aquí suenan más alto que en el juego.</p><ul class="oir" id="oir"></ul></div></section>
-<section class="band light"><div class="in"><h2>Pieza a pieza</h2><div class="pz" id="pz"></div></div></section>
-<section class="band"><div class="in"><h2>Las ocho fases</h2><ol class="ph" id="ph"></ol></div></section>
-<section class="band light"><div class="in"><h2>Cada avance</h2><ol class="log" id="log"></ol>
-<p class="fine">Las piezas se cuentan en los archivos del proyecto. Un punto solo suma cuando está hecho y comprobado; lo que está a medias cuenta cero. Cuánto pesa cada fase es una estimación mía y se corregirá al acabar la fase 3, cuando sepamos lo que cuesta de verdad una hora de juego.</p></div></section>
+
+<section class="hondo" id="hondo">
+<h2>Un pueblo y cinco sitios, cada vez más hondos</h2>
+<div class="sonda" aria-hidden="true"><b><span>0</span><small>m</small></b></div>
+<article class="zona" data-de="0" data-a="0"><figure><img src="web/img/web_bretema.jpg" loading="lazy" alt="Una calle de piedra que baja hacia el mar, de noche."></figure><div><h3>Brétema</h3><p>Granito, lluvia fina y, cada noche, menos ventanas encendidas.</p><p class="credito">El pueblo. Captura del juego</p></div></article>
+<article class="zona" data-de="0" data-a="15"><figure><img src="web/img/web_percebal.jpg" loading="lazy" alt="Pozas entre rocas negras; al fondo, una figura blanca quieta."></figure><div><h3>O Percebal</h3><p>Roca negra y pozas como espejos. Esa roca blanca, ayer, no estaba ahí.</p><p class="credito">Hasta 15 metros. Captura del juego</p></div></article>
+<article class="zona izq" data-de="15" data-a="40"><figure><img src="web/img/mundo_fraga.jpg" loading="lazy" alt="Un bosque de algas altas en pie, de noche."></figure><div><h3>A Fraga</h3><p>Un bosque de algas en pie, que se mece sin agua. No ves a dos metros, y te oyen.</p><p class="credito">De 15 a 40 metros. Imagen hecha en Blender</p></div></article>
+<article class="zona izq" data-de="40" data-a="90"><figure><img src="web/img/mundo_cemiterio.jpg" loading="lazy" alt="Cascos de barcos hundidos entre la niebla."></figure><div><h3>O Cemiterio</h3><p>Barcos hundidos y pasillos inclinados. El agua sube mientras estás dentro.</p><p class="credito">De 40 a 90 metros. Imagen hecha en Blender</p></div></article>
+<article class="zona izq" data-de="90" data-a="160"><figure><img src="web/img/mundo_asolagada.jpg" loading="lazy" alt="Casas de piedra y un campanario bajo el mar, con rayos de luz; una ventana encendida y, en mitad de la calle, una figura blanca."></figure><div><h3>A Asolagada</h3><p>El mismo pueblo, hundido, tal como era en 1926. Entras en tu casa y hay alguien.</p><p class="credito">De 90 a 160 metros. Imagen hecha en Blender</p></div></article>
+<article class="zona izq" data-de="160" data-a="200" id="foxa"><figure><img src="web/img/mundo_foxa.jpg" loading="lazy" alt="En la oscuridad, decenas de figuras de sal de pie, cada una con una luz a los pies; delante, una persona de espaldas con un farol."><canvas></canvas></figure><div><h3>A Foxa</h3><p>Negro absoluto. En el vapor <i>Ultramar</i> viajaban 131 personas. Cada luz es una.</p><p class="credito" id="cuantas">Más de 160 metros. Imagen hecha en Blender</p></div></article>
+</section>
+
+<section class="lleno ficha">
+<div><h2>Primero asusta. Luego entiendes quién era.</h2><p>Sin sangre ni mutilaciones. Lo peor es lo de casa: una mesa puesta, alguien que no te reconoce.</p></div>
+<dl>
+<div><dt>Qué es</dt><dd>Terror en tercera persona, con exploración y deducción. Un jugador</dd></div>
+<div><dt>Dónde</dt><dd>Un pueblo inventado de la costa atlántica gallega, en noviembre de 1966</dd></div>
+<div><dt>Cuánto dura</dt><dd>El objetivo son 20 horas con todo. Todavía es una cuenta sobre el papel</dd></div>
+<div><dt>Para qué</dt><dd>PC, en Steam. Consolas, solo después. Aún sin fecha</dd></div>
+<div><dt>Cómo se juega</dt><dd>Con teclado y ratón, o con mando de Xbox o de PlayStation</dd></div>
+<div><dt>Edad</dt><dd>16 años, como orientación. Con aviso de contenido, modo sin persecución y subtítulos de los sonidos</dd></div>
+<div><dt>Motor</dt><dd>Unreal Engine 5.9</dd></div>
+<div><dt>No tendrá</dt><dd>Armas de fuego, mundo abierto, multijugador ni compras dentro del juego</dd></div>
+</dl>
+</section>
+
+<section class="va"><canvas class="agua" aria-hidden="true"></canvas>
+<h2>Se está haciendo ahora. Va por el <b data-total>…</b></h2><p>Cada pieza se cuenta una a una, y lo que está a medias no suma.</p><a class="boton" href="avance.html">Mira cómo va</a></section>
 </main>
-<script>
-{
-const $=i=>document.getElementById(i);
-const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const num=x=>Number(x).toLocaleString('es-ES',{maximumFractionDigits:1});
-const pc=x=>num(x)+'\u00a0%';
-const bar=p=>`<span class="bar"><i ${p?'':'data-z'} style="width:${Number(p)}%"></i></span>`;
-const icon={hecho:'<path d="M3 11l5 5L17 5" fill="none" stroke="#ffb48a" stroke-width="3"/>',marcha:'<circle cx="10" cy="10" r="7" fill="none" stroke="#ffb48a" stroke-width="2.5"/><path d="M10 3a7 7 0 0 1 0 14z" fill="#ffb48a"/>',falta:'<circle cx="10" cy="10" r="7" fill="none" stroke="#e4ebe8" stroke-width="1.5" opacity=".7"/>'};
-const say={hecho:'hecho',marcha:'en marcha',falta:'falta'};
-const mes=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
-const when=s=>{const[,,m,d,t]=s.match(/^(\d+)-(\d+)-(\d+) (.+)$/);return `${+d} ${mes[m-1]}, ${t}`};
-const draw=d=>{
-  const g=d.fases[d.siguiente];
-  $('tot').innerHTML=`${num(d.total)}<small>\u00a0%</small>`;
-  $('left').innerHTML=`<b>hecho. Queda el ${pc(100-d.total)}</b>Contando el juego entero, hasta que se pueda comprar. Actualizado: ${when(d.actualizado)}.`;
-  $('gate').innerHTML=`<div><b>Próxima puerta: ${e(g.nombre)}</b><span class="n">${pc(g.hecho)}</span></div>${bar(g.hecho)}`;
-  $('chk').innerHTML=g.puntos.map(p=>`<li><svg viewBox="0 0 20 20" aria-hidden="true">${icon[p.estado]}</svg>${e(p.texto)}<span>${say[p.estado]}</span></li>`).join('');
-  $('now').innerHTML=d.marcha.map(x=>`<li><b>${e(x.que)}</b><p>${e(x.detalle)}</p></li>`).join('')||'<li>Nada en marcha ahora mismo.</li>';
-  $('you').innerHTML=d.tuyo.map(x=>`<li>${e(x)}</li>`).join('');
-  $('you').parentNode.hidden=!d.tuyo.length;
-  const fig=(i,pre)=>`<figure><img src="img/${e(i.archivo)}?v=${encodeURIComponent(d.actualizado)}" loading="lazy" alt="${e(i.alt)}"><figcaption><b>${e(i.titulo)}</b>${pre}${e(i.texto)}</figcaption></figure>`;
-  $('cap').innerHTML=d.capturas.map(i=>fig(i,'')).join('');
-  $('met').innerHTML=d.metas.map(i=>fig(i,'')).join('');
-  $('gal').innerHTML=d.imagenes.map(i=>fig(i,'Boceto. ')).join('');
-  $('oir').innerHTML=d.sonidos.map(s=>`<li><b>${e(s.titulo)}</b>${e(s.texto)}<audio controls preload="none" src="sonido/${e(s.archivo)}" aria-label="${e(s.titulo)}"></audio></li>`).join('');
-  $('pz').innerHTML=d.piezas.map(p=>`<div style="display:block"><div><b>${e(p.nombre)}</b><span class="n">${num(p.hechas)} / ${num(p.total)}</span></div>${bar(Math.min(100,100*p.hechas/p.total))}<p>${e(p.nota)}</p></div>`).join('');
-  $('ph').innerHTML=d.fases.map((f,i)=>{
-    const l=(k,t)=>{const x=f.puntos.filter(p=>p.estado===k).map(p=>e(p.texto));return x.length?`<div><dt>${t}</dt><dd>${x.join(' · ')}</dd></div>`:''};
-    return `<li><span class="n ${f.hecho?'':'z'}">${pc(f.hecho)}</span><div><h3>${i}. ${e(f.nombre)}</h3><p>${e(f.que)}. Pesa un ${pc(f.peso)} del total.</p></div><dl>${l('hecho','Hecho')}${l('marcha','En marcha')}${l('falta','Falta')}<div><dt>Puerta</dt><dd><em>${e(f.puerta)}</em></dd></div></dl>${bar(f.hecho)}</li>`}).join('');
-  $('log').innerHTML=d.avances.map(a=>`<li><time datetime="${e(a.cuando.replace(' ','T'))}">${when(a.cuando)}</time><div><b>${e(a.titulo)}</b><p>${e(a.texto)}</p></div>${a.total?`<span class="n">${pc(a.total)}</span>`:''}</li>`).join('');
-  $('m').hidden=false;
-};
-// Los datos llegan como script y no con fetch para que la página funcione al abrirla con doble clic.
-// Se vuelven a leer cada 20 segundos: si hay un avance nuevo, se repinta sola.
-let last='';
-const load=()=>{
-  const s=document.createElement('script');
-  s.src='progreso.js?t='+Date.now();
-  s.onload=()=>{s.remove();const d=window.PROGRESO;if(d&&JSON.stringify(d)!==last){last=JSON.stringify(d);draw(d)}};
-  s.onerror=()=>{s.remove();if(!last)$('left').textContent='No encuentro los datos. Esta página tiene que estar en la carpeta del proyecto.'};
-  document.head.append(s);
-};
-load();setInterval(load,20000);
-}
-</script>
+<footer class="pie"><p>El título es provisional. El pueblo, el barco y las personas son inventados. Juego y página hechos con agentes de inteligencia artificial.</p><a href="#arriba">Volver a la superficie</a></footer>
+<script src="web/comun.js"></script>
+<script src="web/escena.js"></script>
+<script src="web/orilla.js"></script>
+<script src="web/juego.js"></script>
 </body>
 </html>

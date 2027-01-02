@@ -1,5 +1,5 @@
 # El mar recuerda
 
-Avance del desarrollo de un videojuego de terror hecho en Unreal Engine 5.9 con agentes de IA.
+La web de un videojuego de terror hecho en Unreal Engine 5.9 con agentes de IA: de qué va y cómo va.
 
-La página: https://maanuuvegascreator.github.io/el-mar-recuerda/
+https://maanuuvegascreator.github.io/el-mar-recuerda/

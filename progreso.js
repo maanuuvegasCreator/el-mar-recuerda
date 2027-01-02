@@ -1,5 +1,5 @@
 window.PROGRESO = {
- "actualizado": "2027-01-02 11:09",
+ "actualizado": "2027-01-02 14:17",
  "total": 12.1,
  "siguiente": 1,
  "fases": [
@@ -361,12 +361,12 @@ window.PROGRESO = {
    "nombre": "Sonidos de la cala y de la primera misión",
    "total": 50,
    "nota": "Provisionales, hechos por ordenador. Falta oírlos dentro del juego",
-   "hechas": 55
+   "hechas": 66
   },
   {
    "nombre": "Bocetos en 3D",
    "total": 7,
-   "nota": "Completos: marcan el aspecto que hay que alcanzar",
+   "nota": "Completos. Sirvieron para decidir la luz y el ambiente; ya no se enseñan",
    "hechas": 7
   }
  ],
@@ -393,68 +393,30 @@ window.PROGRESO = {
   }
  ],
  "tuyo": [],
- "imagenes": [
-  {
-   "archivo": "terror.jpg",
-   "titulo": "No se mueven mientras las alumbras",
-   "texto": "El pueblo a oscuras. Iria ve a las de delante; a la que tiene detrás, no.",
-   "alt": "De noche y bajo la lluvia, Iria alza un farol en una plaza a oscuras llena de figuras de sal quietas que la miran; una más está detrás de ella, muy cerca"
-  },
-  {
-   "archivo": "faro.jpg",
-   "titulo": "El mar se va",
-   "texto": "Cada noche el agua se retira y deja kilómetros de fondo a la vista.",
-   "alt": "De noche, Iria mira desde una roca el fondo del mar al descubierto; al otro lado, un faro barre la costa"
-  },
-  {
-   "archivo": "juego.jpg",
-   "titulo": "Jugando",
-   "texto": "Te acercas, juntas las pistas y dices un nombre.",
-   "alt": "Vista de juego en tercera persona: Iria alza el farol ante una figura de sal y elige entre tres nombres"
-  },
-  {
-   "archivo": "foxa.jpg",
-   "titulo": "A Foxa",
-   "texto": "Lo más hondo. Hay una luz por cada pasajero.",
-   "alt": "Iria de espaldas ante 131 figuras de sal con luces en la oscuridad del fondo"
-  },
-  {
-   "archivo": "pueblo.jpg",
-   "titulo": "Brétema y A Asolagada",
-   "texto": "El mismo pueblo dos veces: en 1966 y tal como lo guarda el mar desde 1926.",
-   "alt": "El mismo pueblo partido en diagonal: a la izquierda bajo la lluvia, a la derecha hundido en el mar"
-  },
-  {
-   "archivo": "fraga.jpg",
-   "titulo": "A Fraga",
-   "texto": "El agua ya no está, pero las algas siguen de pie y los peces cruzan por el aire.",
-   "alt": "Iria con un farol en un bosque de algas altas como árboles, con un banco de peces en el aire"
-  },
-  {
-   "archivo": "ultramar.jpg",
-   "titulo": "O Cemiterio",
-   "texto": "El Ultramar, partido en dos bajo la luna.",
-   "alt": "Un vapor oxidado partido en dos bajo la luna, con Iria pequeña delante"
-  }
- ],
  "capturas": [
   {
-   "archivo": "juego_playa.jpg",
+   "archivo": "web_playa.jpg",
    "titulo": "La playa, cuando el mar se ha ido",
    "texto": "Captura del juego. La luna se refleja en los charcos y lo que queda de los barcos asoma en la arena.",
    "alt": "De noche, Iria de espaldas con un farol cruza una playa de arena ondulada; la luna brilla en un charco y hay maderos clavados y un acantilado al fondo"
   },
   {
-   "archivo": "juego_cercos.jpg",
-   "titulo": "Los cercos de sal",
-   "texto": "Captura del juego. El rastro de algo que se ha movido en la oscuridad.",
-   "alt": "De noche, Iria con un farol ante una hilera de círculos blancos de sal que se alejan por la arena mojada hacia la niebla"
+   "archivo": "web_percebal.jpg",
+   "titulo": "La lengua de arena",
+   "texto": "Captura del juego. Por aquí se llega a la poza. Hay alguien sentado al fondo.",
+   "alt": "De noche, Iria con un farol entre rocas y charcos; al fondo, junto a una poza, una figura blanca sentada"
   },
   {
-   "archivo": "juego_cocina.jpg",
+   "archivo": "web_cocina.jpg",
    "titulo": "La cocina de Iria",
    "texto": "Captura del juego. Aquí empieza la misión, con la lumbre encendida y Carme cosiendo.",
    "alt": "Iria de pie en una cocina de piedra antigua con la lumbre encendida detrás; al fondo, una mujer mayor cose en una silla baja"
+  },
+  {
+   "archivo": "web_cercos.jpg",
+   "titulo": "Los cercos de sal",
+   "texto": "Captura del juego. El rastro de algo que se ha movido en la oscuridad.",
+   "alt": "De noche, Iria con un farol ante una hilera de círculos blancos de sal que se alejan por la arena mojada hacia la niebla"
   },
   {
    "archivo": "juego_carme.jpg",
@@ -463,28 +425,22 @@ window.PROGRESO = {
    "alt": "Una mujer mayor de pelo gris recogido mira hacia abajo mientras cose, iluminada por la lumbre"
   },
   {
-   "archivo": "juego_calle.jpg",
+   "archivo": "web_calle.jpg",
    "titulo": "La calle de Iria",
    "texto": "Captura del juego. Por aquí se baja de casa al puerto.",
    "alt": "De noche, Iria con un farol baja por una calle estrecha de piedra; hay ropa tendida al fondo y una escalera a la derecha"
+  },
+  {
+   "archivo": "web_riscos.jpg",
+   "titulo": "La grieta",
+   "texto": "Captura del juego. Por donde se sube cuando vuelve el agua.",
+   "alt": "Iria con el farol ante una pared de roca con una grieta estrecha y negra"
   },
   {
    "archivo": "juego_manuela.jpg",
    "titulo": "Manuela, dentro del juego",
    "texto": "Captura del juego, de cerca. Tiene los ojos cerrados y no ha dejado de coser.",
    "alt": "Primer plano de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; levanta una mano como si cosiera"
-  },
-  {
-   "archivo": "cala_nombres.jpg",
-   "titulo": "¿Quién fue?",
-   "texto": "Has juntado las pistas. Ahora hay que decir un nombre, y acertar.",
-   "alt": "Iria con el farol ante una mujer de sal que cose junto a una maleta abierta; a la derecha, una lista de seis nombres con su oficio, edad y destino"
-  },
-  {
-   "archivo": "cala_mando.jpg",
-   "titulo": "Teclado, ratón o mando",
-   "texto": "Los botones en pantalla cambian según lo que uses. Esta pantalla sirve para comprobar el mando.",
-   "alt": "Pantalla de prueba de un mando DualShock 4 con sus botones dibujados"
   }
  ],
  "metas": [
@@ -495,16 +451,40 @@ window.PROGRESO = {
    "alt": "De noche, con luna, una mujer medio cubierta de sal cose sentada junto a una poza; un farol encendido en la orilla se refleja en el agua y, al fondo, los restos de un barco y una casa con una ventana encendida"
   },
   {
+   "archivo": "mundo_fraga.jpg",
+   "titulo": "A Fraga",
+   "texto": "El bosque de algas, entre 15 y 40 metros. Hecha en Blender. Esta zona todavía no existe en el juego.",
+   "alt": "Un bosque de algas altas en pie, con luz verde desde arriba; una persona pequeña con un farol camina entre ellas"
+  },
+  {
+   "archivo": "mundo_cemiterio.jpg",
+   "titulo": "O Cemiterio",
+   "texto": "Los barcos hundidos, entre 40 y 90 metros. Hecha en Blender. Esta zona todavía no existe en el juego.",
+   "alt": "De noche, cascos de barcos rotos con las costillas al aire; entre ellos, una persona con un farol y la luna llena"
+  },
+  {
    "archivo": "iria.jpg",
    "titulo": "Iria",
    "texto": "La que sustituye al muñeco: abrigo de cuero mojado, pañuelo rojo y farol. Fotografiada en Blender; ya está dentro del juego.",
    "alt": "De noche, una mujer con abrigo largo de cuero, pañuelo rojo y botas camina de espaldas por la arena mojada con un farol encendido en la mano; lleva una bolsa al costado"
   },
   {
+   "archivo": "mundo_asolagada.jpg",
+   "titulo": "A Asolagada",
+   "texto": "El pueblo hundido, entre 90 y 160 metros. Hecha en Blender. Esta zona todavía no existe en el juego.",
+   "alt": "Casas de piedra y un campanario bajo el mar, con rayos de luz; una ventana encendida y, en mitad de la calle, una figura blanca"
+  },
+  {
    "archivo": "manuela.jpg",
    "titulo": "Manuela, de cerca",
    "texto": "Media cara de persona, media de sal. Sigue cosiendo un vestido que no está. Ya está dentro del juego.",
    "alt": "Dos primeros planos de una mujer con pañuelo y los ojos cerrados: media cara es piel y la otra media, sal agrietada; en el segundo sostiene un hilo entre los dedos"
+  },
+  {
+   "archivo": "mundo_foxa.jpg",
+   "titulo": "A Foxa",
+   "texto": "A más de 160 metros. Hecha en Blender. Esta zona todavía no existe en el juego.",
+   "alt": "En la oscuridad, decenas de figuras de sal de pie, cada una con una luz a los pies; delante, una persona de espaldas con un farol"
   },
   {
    "archivo": "manuela_de_pie.jpg",
@@ -561,6 +541,12 @@ window.PROGRESO = {
   }
  ],
  "avances": [
+  {
+   "cuando": "2027-01-02 14:11",
+   "titulo": "La web, nueva de arriba abajo",
+   "texto": "Ahora hay dos páginas: una cuenta de qué va el juego y la otra cómo va. Las imágenes están hechas con los modelos del propio juego y reaccionan al farol, al agua y al movimiento. También hay una prueba del farol para jugar en la propia página.",
+   "total": 12.1
+  },
   {
    "cuando": "2027-01-02 11:09",
    "titulo": "«No son rocas», montada en Unreal",
